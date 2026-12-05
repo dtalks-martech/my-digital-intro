@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+<title id="title">Portrait placeholder</title><desc id="desc">Temporary editorial portrait placeholder to be replaced with Diwas Tripathi's photo.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dfe4d8"/><stop offset="1" stop-color="#aab9a8"/></linearGradient></defs>
+<rect width="900" height="1100" fill="url(#bg)"/>
+<circle cx="450" cy="380" r="160" fill="#758b7c" opacity=".55"/>
+<path d="M170 1000c20-240 130-360 280-360s260 120 280 360" fill="#758b7c" opacity=".55"/>
+<text x="450" y="1015" text-anchor="middle" fill="#31473c" font-family="Arial,sans-serif" font-size="26" letter-spacing="5">YOUR PORTRAIT GOES HERE</text>
+</svg>
