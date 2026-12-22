@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Diwas Tripathi, growth marketing leader and hands-on strategist.">
+  <title>About | Diwas Tripathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0d1016; --surface:#171c25; --surface2:#1d2430; --line:#303846;
+      --text:#f4f5f7; --muted:#aab2bf; --gold:#efa83d; --gold2:#ffd18a;
+      --teal:#69c8b1; --max:1220px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+    header{height:82px;border-bottom:1px solid rgba(255,255,255,.09);display:flex;align-items:center;position:sticky;top:0;background:rgba(13,16,22,.92);backdrop-filter:blur(14px);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{font:800 27px Manrope,sans-serif;letter-spacing:-2px}.logo span{color:var(--gold)}
+    nav{display:flex;gap:30px;align-items:center;font-size:13px;color:#c5cbd4}
+    nav a:hover,.footer-links a:hover{color:var(--gold)}
+    .nav-cta{padding:11px 17px;border:1px solid var(--gold);border-radius:5px;color:var(--gold2)}
+    .eyebrow{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.045em;line-height:1.08}
+    h1{font-size:clamp(44px,6vw,76px);max-width:760px;margin:20px 0}
+    h1 em,h2 em{font-style:normal;color:var(--gold2)}
+    h2{font-size:clamp(34px,4vw,50px);margin:14px 0 18px}
+    h3{font-size:21px;margin-bottom:10px}
+    .lead{font-size:18px;line-height:1.75;color:#c1c8d2;max-width:690px}
+    .muted{color:var(--muted)}
+    .hero{padding:88px 0 82px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;right:-140px;top:-200px;background:radial-gradient(circle,rgba(239,168,61,.16),transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:64px;align-items:center;position:relative;z-index:1}
+    .hero-copy{padding:10px 0}
+    .hero-copy .lead{margin:24px 0 30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:5px;font-weight:700;font-size:13px;transition:.25s}
+    .btn-primary{background:var(--gold);color:#17130d}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px #efa83d35}
+    .btn-quiet{border:1px solid #596271;color:#e7eaf0}.btn-quiet:hover{border-color:var(--gold);color:var(--gold2)}
+    .portrait{min-height:430px;border:1px solid #3b4655;border-radius:14px;background:linear-gradient(145deg,#283241,#171d27 58%,#3b2b18);position:relative;overflow:hidden;display:grid;place-items:center}
+    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid #efa83d55;border-radius:50%;width:310px;height:310px}
+    .portrait:after{width:230px;height:230px}
+    .portrait-inner{position:relative;z-index:1;text-align:center;padding:30px}
+    .portrait-mark{width:128px;height:128px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(145deg,#f7c36e,#b87924);color:#17130d;font:800 42px Manrope;box-shadow:0 0 0 14px #efa83d18,0 0 0 30px #efa83d0c}
+    .portrait-inner strong{display:block;font:700 13px Manrope;letter-spacing:.08em;text-transform:uppercase}
+    .portrait-inner small{color:#c1c8d2}
+    .portrait-note{position:absolute;bottom:18px;left:20px;font-size:10px;letter-spacing:1px;color:#d4d9e1;text-transform:uppercase}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:62px}
+    .stat{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:22px 22px 20px;min-height:125px;transition:.25s}
+    .stat:hover{transform:translateY(-5px);border-color:#9c743d}
+    .stat strong{display:block;font:800 30px Manrope;color:var(--gold2);letter-spacing:-1px;margin-bottom:4px}
+    .stat span{font-size:12px;color:#b9c1cd}
+    section{padding:86px 0;border-top:1px solid rgba(255,255,255,.07)}
+    .section-head{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:end;margin-bottom:38px}
+    .section-head p{max-width:460px;margin:0;color:var(--muted)}
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .story-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:28px}
+    .story-card p{color:#b8c0cc;margin:0}
+    .story-card .number{font:700 12px Manrope;color:var(--gold);letter-spacing:1px;margin-bottom:18px}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .principle{padding:27px;background:var(--surface);border:1px solid var(--line);border-radius:9px;min-height:205px;transition:.25s}
+    .principle:hover{background:var(--surface2);transform:translateY(-4px)}
+    .principle .symbol{font:700 22px Manrope;color:var(--gold);margin-bottom:20px}
+    .principle p{font-size:14px;color:var(--muted);margin:0}
+    .journey{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+    .journey-row{display:grid;grid-template-columns:190px 1fr 150px;gap:24px;padding:23px 26px;border-bottom:1px solid var(--line);align-items:center}
+    .journey-row:last-child{border-bottom:0}
+    .journey-row .date{font-size:11px;letter-spacing:1px;color:var(--gold);font-weight:700}
+    .journey-row strong{font:700 16px Manrope}
+    .journey-row p{font-size:13px;color:var(--muted);margin:5px 0 0}
+    .journey-row .tag{justify-self:end;font-size:11px;color:#cbd2dc;border:1px solid #424b58;border-radius:20px;padding:6px 11px}
+    .beyond{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .beyond-card{padding:30px;background:linear-gradient(140deg,#1d2631,#171c25);border:1px solid var(--line);border-radius:10px}
+    .beyond-card p{color:var(--muted);margin-bottom:0}
+    .contact-band{background:linear-gradient(110deg,#202a35,#2a241b);border:1px solid #4a463d;border-radius:12px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .contact-band h2{font-size:clamp(30px,4vw,44px);margin:10px 0}
+    footer{border-top:1px solid rgba(255,255,255,.1);padding:30px 0 38px}
+    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .footer-links{display:flex;gap:22px;flex-wrap:wrap;color:#b9c1cd;font-size:12px}
+    .copyright{font-size:11px;color:#7f8997;margin-top:20px}
+    @media(max-width:850px){
+      .wrap{width:min(100% - 38px,var(--max))}nav{gap:15px}.hero-grid,.section-head{grid-template-columns:1fr}.portrait{min-height:320px;max-width:520px;width:100%}.stats{grid-template-columns:repeat(2,1fr)}.principles{grid-template-columns:1fr 1fr}.journey-row{grid-template-columns:130px 1fr}.journey-row .tag{display:none}
+    }
+    @media(max-width:560px){
+      header{height:auto;padding:17px 0}.nav{align-items:flex-start}.nav nav{justify-content:flex-end;flex-wrap:wrap;max-width:75%;font-size:11px;gap:10px 15px}.nav-cta{padding:7px 10px}.hero{padding:62px 0}.hero-grid{gap:35px}.stats,.story-grid,.principles,.beyond{grid-template-columns:1fr}.stat{min-height:unset}.journey-row{grid-template-columns:1fr;gap:8px;padding:20px}.contact-band,.footer-row{align-items:flex-start;flex-direction:column}.contact-band{padding:28px}.footer-links{gap:13px}
+    }
+  </style>
+<link rel="icon" type="image/webp" href="assets/d-talks-logo.webp">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="D-talks home"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="case-studies/index.html">Case Studies</a>
+      <a href="capabilities.html">Capabilities</a>
+      <a href="resources.html">Resources</a>
+      <a class="nav-cta" href="contact.html">Let's connect ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" style="border-top:0">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">A little about me / Growth marketing leadership</div>
+          <h1>I build growth strategies.<br><em>I lead execution.</em></h1>
+          <p class="lead">I’m a growth marketing professional with 9+ years of experience turning business goals into practical marketing systems. I work across strategy, acquisition, content, SEO, ABM and team leadership, staying close to both the decisions and the delivery.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="case-studies/index.html">Explore selected work ↗</a>
+            <a class="btn btn-quiet" href="assets/Diwas_Tripathi_CV.pdf" target="_blank" rel="noopener">View CV ↗</a>
+          </div>
+        </div>
+        <div class="portrait" style="min-height:430px;overflow:hidden;padding:0" role="img" aria-label="Diwas Tripathi professional portrait">
+          <img src="assets/diwas-portrait.webp" alt="Diwas Tripathi" style="width:100%;height:100%;min-height:430px;object-fit:cover;object-position:center 25%;display:block">
+          <div class="portrait-note">Strategy · Execution · Leadership</div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>9+</strong><span>Years across digital and growth marketing</span></div>
+        <div class="stat"><strong>42</strong><span>Client accounts supported at Seasia</span></div>
+        <div class="stat"><strong>17</strong><span>Websites within a multi-site SEO programme</span></div>
+        <div class="stat"><strong>37</strong><span>People in the central marketing organisation</span></div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="section-head">
+        <div><div class="eyebrow">01 / The journey</div><h2>Built through doing.<br><em>Strengthened by learning.</em></h2></div>
+        <p>My career has moved through content, SEO, digital marketing, growth programmes and team leadership. Each step has added a different lens to how I understand marketing.</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card"><div class="number">01 — START WITH THE CRAFT</div><h3>Content taught me clarity.</h3><p>I began in content, learning how to research an audience, understand a subject and communicate an idea with purpose. That foundation still shapes how I approach positioning and messaging.</p></article>
+        <article class="story-card"><div class="number">02 — BUILD THE SYSTEM</div><h3>SEO taught me compounding growth.</h3><p>Working across websites and industries helped me connect technical foundations, content, user journeys and measurement. I learned to build repeatable systems rather than chase isolated wins.</p></article>
+        <article class="story-card"><div class="number">03 — LEAD THE ENGINE</div><h3>Leadership taught me leverage.</h3><p>As responsibilities grew, my work expanded into team development, operating rhythms, prioritisation, client conversations and cross-functional execution.</p></article>
+        <article class="story-card"><div class="number">04 — STAY CLOSE TO THE WORK</div><h3>Growth keeps me curious.</h3><p>I enjoy setting direction, but I also value the detail: the landing page, the campaign logic, the analytics, the content and the conversations that move a plan forward.</p></article>
+      </div>
+    </section>
+
+    <section id="philosophy">
+      <div class="section-head">
+        <div><div class="eyebrow">02 / How I think</div><h2>Good strategy is clear.<br><em>Good execution proves it.</em></h2></div>
+        <p>I prefer evidence over assumptions, focused priorities over long wish lists, and measurable progress over activity for its own sake.</p>
+      </div>
+      <div class="principles">
+        <article class="principle"><div class="symbol">↗ 01</div><h3>Start with the business</h3><p>Understand the commercial goal, audience, market and constraints before choosing channels or tactics.</p></article>
+        <article class="principle"><div class="symbol">◎ 02</div><h3>Prioritise with intent</h3><p>Balance impact, urgency, effort, dependencies and available resources. Make the next move clear.</p></article>
+        <article class="principle"><div class="symbol">⌁ 03</div><h3>Build, measure, adapt</h3><p>Connect execution to useful measurement, learn from the signal and improve the system continuously.</p></article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <div><div class="eyebrow">03 / Career snapshot</div><h2>A decade of<br><em>building and learning.</em></h2></div>
+        <p>A progression from content and search execution to broader growth marketing, programme ownership and team leadership.</p>
+      </div>
+      <div class="journey">
+        <div class="journey-row"><div class="date">SEP 2025 – AUG 2026</div><div><strong>Marketing Manager · Branch International</strong><p>Owned website SEO and organic acquisition, Google Play ASO, retargeting and brand activity.</p></div><div class="tag">Consumer fintech</div></div>
+        <div class="journey-row"><div class="date">NOV 2022 – JUL 2024</div><div><strong>Assistant Manager – Online Marketing · Flatworld Solutions</strong><p>Led multi-site SEO operations, then built and managed an account-based marketing programme.</p></div><div class="tag">B2B / ABM</div></div>
+        <div class="journey-row"><div class="date">APR 2018 – APR 2022</div><div><strong>Seasia Infotech · Three progressive roles</strong><p>Moved from Content Writer to Content Lead and Assistant Manager – Digital Marketing.</p></div><div class="tag">Leadership</div></div>
+        <div class="journey-row"><div class="date">2015 – 2018</div><div><strong>Early career · Content and digital marketing</strong><p>Built the foundations in content, research, digital publishing and search.</p></div><div class="tag">Foundations</div></div>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <div class="section-head">
+        <div><div class="eyebrow">04 / Beyond the job title</div><h2>Curiosity doesn't<br><em>clock out.</em></h2></div>
+        <p>There is more to a career than a list of tools and job titles. I make room for learning, creating and contributing beyond day-to-day work.</p>
+      </div>
+      <div class="beyond">
+        <article class="beyond-card"><div class="eyebrow">Create</div><h3>D-Talks and storytelling</h3><p>Building a space for conversations around news, culture, ideas and the stories behind them.</p></article>
+        <article class="beyond-card"><div class="eyebrow">Learn</div><h3>Reading and continuous learning</h3><p>Exploring ideas across technology, business, communication and human behaviour, then bringing useful perspectives back into my work.</p></article>
+        <article class="beyond-card"><div class="eyebrow">Contribute</div><h3>Community and social impact</h3><p>Interested in contributing time, skills and practical support to meaningful community or NGO initiatives.</p></article>
+        <article class="beyond-card"><div class="eyebrow">Explore</div><h3>Ideas beyond one business model</h3><p>Open to growth challenges across B2B, B2C and D2C, and to opportunities where strategy and execution can make a measurable difference.</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-band">
+        <div><div class="eyebrow">The next chapter</div><h2>Let's build something<br><em>meaningful.</em></h2><p class="muted" style="margin:0">Open to growth and marketing leadership conversations across B2B, B2C and D2C.</p></div>
+        <a class="btn btn-primary" href="mailto:diwastripathi@gmail.com">Start a conversation ↗</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="logo" href="index.html"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:138px;height:auto;max-height:45px;object-fit:contain"></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="index.html#experience">Experience</a><a href="case-studies/index.html">Case studies</a><a href="index.html#capabilities">Capabilities</a><a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Diwas Tripathi. Growth strategy, marketing and execution.</div>
+  </div>
+</footer>
+</body>
+</html>

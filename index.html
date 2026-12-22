@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Diwas Tripathi - Growth Marketing Leader">
+<title>Diwas Tripathi | Growth Marketing Leader | D-talks</title>
+<style>
+:root{
+ --bg:#0b0d12;--bg2:#10131a;--surface:#171b23;--surface2:#1d222b;
+ --text:#f4f5f7;--muted:#aab1bd;--soft:#7f8997;--line:#303744;
+ --amber:#efa63f;--amber2:#ffd18a;--green:#8eb8a1;
+ --max:1220px;--radius:13px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 72px));margin-inline:auto}
+section{padding:112px 0;position:relative}
+.section-head{display:grid;grid-template-columns:1.05fr .75fr;gap:50px;align-items:end;margin-bottom:48px}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--amber);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.kicker:before{content:"";width:27px;height:1px;background:var(--amber)}
+h1,h2,h3,p{margin-top:0}
+h2{font-size:clamp(34px,4.2vw,58px);line-height:1.04;letter-spacing:-2.7px;margin:17px 0 0;font-weight:740}
+h2 em{font-style:normal;color:var(--amber2)}
+.section-head>p{max-width:470px;color:var(--muted);font-size:14px;line-height:1.85;margin:0 0 4px}
+.muted{color:var(--muted)}
+header{height:78px;position:sticky;top:0;z-index:50;background:rgba(11,13,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.09)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;line-height:0}.logo img{display:block;width:158px;height:auto;max-height:54px;object-fit:contain;object-position:left center}
+
+.navlinks{display:flex;align-items:center;gap:29px;font-size:12px;color:#c2c8d1}
+.navlinks a{transition:color .2s}
+.navlinks a:hover{color:var(--amber2)}
+.navlinks .nav-cta{padding:10px 15px;border:1px solid var(--amber);border-radius:4px;color:var(--amber2)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:5px}
+.hero{min-height:690px;padding:90px 0 70px;display:flex;align-items:center;position:relative}
+.hero:after{content:"";position:absolute;right:-190px;top:0;width:650px;height:650px;background:radial-gradient(circle,rgba(239,166,63,.10),transparent 66%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:62px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(52px,6.6vw,88px);line-height:.96;letter-spacing:-5px;margin:22px 0 25px;font-weight:780}
+.hero h1 .line2{color:var(--amber2)}
+.hero-copy>p{max-width:580px;color:var(--muted);font-size:16px;line-height:1.85}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 18px;border-radius:4px;font-size:12px;font-weight:750;transition:transform .2s,background .2s,border .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:var(--amber);color:#17130d}
+.btn-outline{border:1px solid #59616e;color:#f1f2f4;background:rgba(255,255,255,.02)}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:42px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:10px;letter-spacing:1.2px;text-transform:uppercase}
+.hero-art{height:475px;position:relative;display:grid;place-items:center}
+.portrait-frame{position:absolute;width:310px;height:390px;border-radius:160px 160px 12px 12px;right:80px;top:35px;background:#18212b;border:1px solid #59616e;overflow:hidden;box-shadow:0 28px 75px rgba(0,0,0,.42)}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:48% 30%;display:block}
+
+.portrait-label{position:absolute;z-index:2;bottom:18px;left:20px;color:#f7f7f7;font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.float-ui{position:absolute;z-index:4;background:rgba(22,26,34,.94);border:1px solid #444c58;border-radius:9px;padding:13px 15px;box-shadow:0 15px 40px rgba(0,0,0,.4);backdrop-filter:blur(12px);font-size:10px;color:#b9c1cb}
+.float-ui strong{display:block;color:var(--amber2);font-size:17px;line-height:1.2;margin-bottom:4px}
+.ui-top{top:48px;left:0}.ui-bottom{bottom:42px;right:0}
+.mini-bars{display:flex;align-items:end;gap:5px;height:32px;margin-top:8px}
+.mini-bars i{display:block;width:9px;background:var(--amber);border-radius:3px 3px 0 0}
+.hero-orbit{position:absolute;width:420px;height:420px;border:1px solid rgba(239,166,63,.22);border-radius:50%;right:22px;top:28px;animation:rotate 35s linear infinite}
+.hero-orbit:before,.hero-orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.08);border-radius:50%;inset:30px}
+.hero-orbit:after{inset:72px}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.scroll-note{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:2px;color:var(--soft);text-transform:uppercase}
+.scroll-note:after{content:"";display:block;width:1px;height:25px;background:var(--amber);margin:8px auto 0}
+.impact-strip{padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e1117}
+.impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.impact-item{padding:6px 22px;border-right:1px solid var(--line)}
+.impact-item:first-child{padding-left:0}.impact-item:last-child{border:0}
+.impact-item strong{display:block;color:var(--amber2);font-size:30px;letter-spacing:-1.5px;line-height:1.1}
+.impact-item span{display:block;color:var(--muted);font-size:11px;margin-top:8px}
+#work{background:var(--bg2)}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project-card{position:relative;min-height:315px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#1b2029,#141820);padding:27px;overflow:hidden;transition:transform .28s,border-color .28s,box-shadow .28s}
+.project-card:hover{transform:translateY(-7px);border-color:#9c7139;box-shadow:0 22px 50px rgba(0,0,0,.25)}
+.project-card:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-95px;top:-105px;background:radial-gradient(circle,rgba(239,166,63,.14),transparent 68%);transition:transform .35s}
+.project-card:hover:after{transform:scale(1.35)}
+.project-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.project-type{font-size:9px;letter-spacing:1.6px;color:var(--amber);text-transform:uppercase;font-weight:800}
+.project-arrow{width:34px;height:34px;border:1px solid #505966;border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+.project-card:hover .project-arrow{background:var(--amber);color:#15110b;border-color:var(--amber)}
+.project-card h3{font-size:30px;letter-spacing:-1.2px;line-height:1.08;margin:34px 0 10px;position:relative;z-index:1}
+.project-card p{max-width:420px;color:var(--muted);font-size:13px;line-height:1.7;position:relative;z-index:1}
+.project-metrics{display:flex;gap:26px;margin-top:24px;position:relative;z-index:1}
+.project-metrics strong{display:block;color:var(--amber2);font-size:21px;letter-spacing:-.7px}
+.project-metrics span{display:block;color:var(--soft);font-size:9px;margin-top:3px}
+.project-link{position:absolute;left:27px;bottom:23px;font-size:10px;color:var(--amber2);letter-spacing:1px;text-transform:uppercase;font-weight:800}
+.project-card .project-metrics{margin-bottom:36px}
+.playbook{background:var(--bg)}
+.playbook-panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,#171b23,#11151b);padding:35px}
+.funnel{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;position:relative;margin:8px 0 32px}
+.funnel:before{content:"";position:absolute;left:8%;right:8%;top:27px;height:1px;background:linear-gradient(90deg,var(--amber),#6c777f);opacity:.55}
+.stage{position:relative;z-index:1;text-align:center;cursor:pointer}
+.stage-dot{width:54px;height:54px;border:1px solid #626b78;border-radius:50%;background:#1b2029;display:grid;place-items:center;margin:0 auto 13px;color:var(--amber2);font-size:17px;transition:all .22s}
+.stage:hover .stage-dot,.stage.active .stage-dot{background:var(--amber);color:#15110b;border-color:var(--amber);box-shadow:0 0 0 7px rgba(239,166,63,.09)}
+.stage b{font-size:12px;display:block}
+.stage small{font-size:9px;color:var(--soft)}
+.stage-detail{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;min-height:110px}
+.stage-detail strong{font-size:22px;letter-spacing:-.6px}
+.stage-detail p{color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+.cap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:24px}
+.cap-card{border:1px solid var(--line);border-radius:9px;background:var(--surface);padding:20px;min-height:125px;transition:transform .2s,border-color .2s}
+.cap-card:hover{transform:translateY(-4px);border-color:#98703e}
+.cap-card .num{font-size:10px;color:var(--amber);letter-spacing:1px}
+.cap-card h3{font-size:14px;margin:13px 0 5px}
+.cap-card p{font-size:10px;color:var(--soft);margin:0}
+#resources{background:var(--bg2)}
+.resource-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.resource-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.resource-panel h3{font-size:20px;letter-spacing:-.5px;margin:0 0 19px}
+.tool-list{display:flex;flex-wrap:wrap;gap:9px}
+.tool{padding:8px 11px;border:1px solid #3b4350;border-radius:4px;background:#1e242d;color:#d4d8df;font-size:11px;transition:border .2s,color .2s}
+.tool:hover{border-color:var(--amber);color:var(--amber2)}
+.credential{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid var(--line);font-size:12px}
+.credential span:last-child{color:var(--soft);text-align:right;font-size:10px}
+.next-chapter{margin-top:22px;border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:linear-gradient(110deg,#1a2028,#171a20)}
+.next-chapter h3{font-size:23px;margin:0 0 8px}
+.next-chapter p{font-size:13px;color:var(--muted);max-width:800px;margin:0}
+.next-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.next-tags span{font-size:10px;border:1px solid #515a66;border-radius:20px;padding:7px 12px;color:#d8dce2}
+#about{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:70px;align-items:center}
+.about-photo{height:410px;border-radius:12px;border:1px solid var(--line);background:#171c24;position:relative;overflow:hidden}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+
+.photo-note{position:absolute;z-index:2;bottom:18px;left:18px;font-size:9px;letter-spacing:1.5px;color:white;text-transform:uppercase}
+.about-copy h2{margin-bottom:22px}
+.about-copy>p{font-size:14px;line-height:1.9;color:var(--muted);max-width:690px}
+.about-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.fact{border-left:2px solid var(--amber);padding:5px 0 5px 13px}
+.fact strong{display:block;font-size:19px;color:var(--text)}
+.fact span{font-size:10px;color:var(--soft)}
+.about-bottom{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.about-bottom span{font-size:11px;color:var(--soft)}
+#connect{background:var(--bg2);padding:100px 0}
+.connect-box{position:relative;overflow:hidden;border:1px solid #414957;border-radius:14px;padding:56px 58px;background:linear-gradient(110deg,#1b2029 0%,#20242c 65%,#28231b 100%);display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.connect-box:after{content:"";position:absolute;right:-130px;top:-240px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(239,166,63,.2),transparent 68%)}
+.connect-copy{position:relative;z-index:1}
+.connect-copy h2{font-size:clamp(36px,4.5vw,58px);margin:17px 0}
+.connect-copy h2 span{color:var(--amber2)}
+.connect-copy p{font-size:14px;color:var(--muted);max-width:600px;line-height:1.85}
+.connect-art{height:235px;position:relative;z-index:1;display:grid;place-items:center}
+.connect-orbit{width:205px;height:205px;border:1px solid rgba(239,166,63,.45);border-radius:50%;position:absolute}
+.connect-orbit:before,.connect-orbit:after{content:"";position:absolute;inset:23px;border:1px solid rgba(255,255,255,.13);border-radius:50%}
+.connect-orbit:after{inset:52px}
+.connect-core{width:85px;height:85px;border-radius:50%;background:linear-gradient(145deg,#f7c879,#b87927);box-shadow:0 0 60px rgba(239,166,63,.2)}
+footer{background:#080a0f;border-top:1px solid var(--line);padding:38px 0 25px}
+.footer-top{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.footer-brand p{color:var(--soft);font-size:11px;margin:8px 0 0}
+.footer-links{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:#b4bbc5}
+.footer-links a:hover{color:var(--amber2)}
+.footer-bottom{border-top:1px solid #252b35;margin-top:27px;padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#737d8b;font-size:10px}
+.chart-wrap{margin-top:28px;border:1px solid var(--line);background:#12161d;border-radius:10px;padding:20px}
+.chart-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:15px}
+.chart-head strong{font-size:12px}
+.chart-head span{font-size:10px;color:var(--soft)}
+.chart-svg{width:100%;height:auto;display:block;overflow:visible}
+.chart-svg .gridline{stroke:#303744;stroke-width:1;stroke-dasharray:4 6}
+.chart-svg .area{fill:url(#areaFill)}
+.chart-svg .line{fill:none;stroke:var(--amber);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.2s ease forwards}
+.chart-svg circle{fill:var(--amber2);stroke:#141820;stroke-width:3;cursor:pointer}
+@keyframes draw{to{stroke-dashoffset:0}}
+.chart-legend{display:flex;gap:20px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:10px}
+.chart-legend i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-right:7px}
+.tooltip{font-size:10px;color:var(--amber2);min-height:18px;margin-top:8px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){
+ .wrap{width:min(var(--max),calc(100% - 42px))}
+ .navlinks{gap:15px}.logo img{width:142px}.hero-grid{gap:20px}.hero-art{transform:scale(.88);transform-origin:center}
+ .section-head{gap:25px}.cap-grid{grid-template-columns:repeat(2,1fr)}
+ .about-grid{gap:35px}
+}
+@media(max-width:680px){
+ section{padding:76px 0}.wrap{width:calc(100% - 36px)}
+ header{height:68px}.logo img{width:132px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#11151c;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch}
+ .navlinks.open{display:flex}.navlinks a{padding:7px 0}.navlinks .nav-cta{text-align:center}
+ .hero{padding:60px 0 65px;min-height:unset}.hero-grid{grid-template-columns:1fr;gap:5px}.hero h1{font-size:clamp(49px,13vw,68px);letter-spacing:-3.5px}
+ .hero-art{height:360px;transform:none}.portrait-frame{width:230px;height:300px;right:calc(50% - 115px);top:28px}
+ .hero-orbit{width:310px;height:310px;right:calc(50% - 155px);top:20px}.ui-top{left:0;top:25px}.ui-bottom{right:0;bottom:20px}
+ .hero-meta{margin-top:25px}.scroll-note{display:none}
+ .impact-grid{grid-template-columns:repeat(2,1fr);gap:20px}.impact-item{padding:5px 12px;border-right:0;border-left:1px solid var(--line)}.impact-item:first-child{padding-left:12px}
+ .section-head{grid-template-columns:1fr;gap:16px;margin-bottom:30px}h2{letter-spacing:-1.8px}
+ .project-grid{grid-template-columns:1fr}.project-card{min-height:300px}.project-card h3{font-size:27px}
+ .playbook-panel{padding:22px 15px}.funnel{gap:3px}.stage-dot{width:42px;height:42px;font-size:14px}.stage b{font-size:10px}.stage small{font-size:8px}
+ .stage-detail{grid-template-columns:1fr;gap:8px}.cap-grid{gap:9px}.cap-card{padding:14px;min-height:118px}
+ .resource-grid{grid-template-columns:1fr}.resource-panel{padding:22px}
+ .about-grid{grid-template-columns:1fr;gap:28px}.about-photo{height:330px;max-width:390px;width:100%;margin:auto}
+ .about-facts{gap:8px}.fact strong{font-size:16px}
+ .about-bottom{align-items:flex-start;flex-direction:column}
+ #connect{padding:70px 0}.connect-box{grid-template-columns:1fr;padding:32px 24px;gap:0}.connect-art{height:150px;order:-1}.connect-orbit{width:135px;height:135px}.connect-orbit:before{inset:15px}.connect-orbit:after{inset:35px}
+ .footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-links{gap:14px}
+}
+</style>
+<link rel="icon" type="image/webp" href="assets/d-talks-logo.webp">
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="index.html" aria-label="D-talks, Diwas Tripathi home"><img src="assets/d-talks-logo.webp" alt="D-talks: Conversations, Perspectives, Stories"></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">Menu ☰</button>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+   <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="case-studies/index.html">Case Studies</a><a href="capabilities.html">Capabilities</a><a href="resources.html">Resources</a><a class="nav-cta" href="contact.html">Let's connect ↗</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="kicker">Growth marketing · Strategy · Leadership</div>
+   <h1>I build growth<br><span class="line2">strategies.</span><br>I lead execution.</h1>
+   <p>I bring market understanding, strategic thinking and hands-on execution together to build marketing systems that create measurable business progress.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="#work">Explore selected work ↗</a>
+    <a class="btn btn-outline" href="#about">More about me ↓</a>
+   </div>
+   <div class="hero-meta"><span>9+ years across marketing</span><span>B2B · B2C · D2C</span><span>Strategy to execution</span></div>
+  </div>
+  <div class="hero-art" aria-label="Diwas Tripathi portrait with floating growth dashboard">
+   <div class="hero-orbit"></div>
+   <div class="portrait-frame"><img src="assets/diwas-portrait.webp" alt="Diwas Tripathi in a navy blazer"></div>
+   <div class="float-ui ui-top"><strong>Growth, by design</strong>Research · Prioritise · Execute<div class="mini-bars"><i style="height:12px"></i><i style="height:18px"></i><i style="height:15px"></i><i style="height:25px"></i><i style="height:32px"></i><i style="height:28px"></i></div></div>
+   <div class="float-ui ui-bottom"><strong>From insight to impact</strong>One connected growth system</div>
+  </div>
+ </div>
+ <div class="scroll-note">Scroll to explore</div>
+</section>
+
+<div class="impact-strip" id="impact">
+ <div class="wrap impact-grid">
+  <div class="impact-item"><strong>~0 → ~7K</strong><span>Daily organic website visits at Branch</span></div>
+  <div class="impact-item"><strong>3K → 14K</strong><span>Total daily website traffic at Branch</span></div>
+  <div class="impact-item"><strong>12K</strong><span>Target accounts in Flatworld ABM programme</span></div>
+  <div class="impact-item"><strong>37</strong><span>Central marketing team at Seasia</span></div>
+ </div>
+</div>
+
+<section id="work">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div><div class="kicker">Selected work</div><h2>Real growth stories.<br><em>Built through execution.</em></h2></div>
+   <p>A selection of growth, acquisition and marketing leadership work across fintech, B2B services and multi-site digital environments. Select a project to explore the thinking and work behind it.</p>
+  </div>
+  <div class="project-grid">
+   <a class="project-card reveal" href="case-studies/branch-growth.html">
+    <div class="project-top"><span class="project-type">01 · Consumer fintech · Branch</span><span class="project-arrow">↗</span></div>
+    <h3>Building an organic acquisition engine.</h3>
+    <p>Building the SEO foundation, growing organic discovery and connecting digital acquisition to business outcomes.</p>
+    <div class="project-metrics"><div><strong>~0 → ~7K</strong><span>Daily organic visits</span></div><div><strong>~350</strong><span>Monthly organic direct-web FTBs</span></div></div>
+    <span class="project-link">Explore case study ↗</span>
+   </a>
+   <a class="project-card reveal" href="case-studies/rcm-abm.html">
+    <div class="project-top"><span class="project-type">02 · B2B · Account-based marketing</span><span class="project-arrow">↗</span></div>
+    <h3>Turning target accounts into pipeline.</h3>
+    <p>Designing an account-based programme across healthcare, engineering services and insurance backoffice.</p>
+    <div class="project-metrics"><div><strong>12,000</strong><span>Target accounts</span></div><div><strong>46</strong><span>Closed-won deals</span></div></div>
+    <span class="project-link">Explore case study ↗</span>
+   </a>
+   <a class="project-card reveal" href="case-studies/flatworld-growth.html">
+    <div class="project-top"><span class="project-type">03 · Multi-site SEO · B2B</span><span class="project-arrow">↗</span></div>
+    <h3>Creating an operating model for multi-site SEO.</h3>
+    <p>Coordinating SEO operations across 17 websites, with shared priorities, team workflows and delivery cadence.</p>
+    <div class="project-metrics"><div><strong>17</strong><span>Websites</span></div><div><strong>3 + 2</strong><span>SEO executives + writers</span></div></div>
+    <span class="project-link">Explore case study ↗</span>
+   </a>
+   <a class="project-card reveal" href="case-studies/seasia-growth.html">
+    <div class="project-top"><span class="project-type">04 · Marketing leadership · Seasia</span><span class="project-arrow">↗</span></div>
+    <h3>Scaling a central marketing organisation.</h3>
+    <p>Progressing through three roles, leading a central team and supporting in-house growth alongside client delivery.</p>
+    <div class="project-metrics"><div><strong>37</strong><span>Central team</span></div><div><strong>42</strong><span>Client accounts supported</span></div></div>
+    <span class="project-link">Explore case study ↗</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="playbook" id="capabilities">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div><div class="kicker">How I approach growth</div><h2>A connected playbook.<br><em>Not disconnected tactics.</em></h2></div>
+   <p>Good growth work starts with understanding the business, then connecting the right audience, channels, experience and measurement into one operating system.</p>
+  </div>
+  <div class="playbook-panel reveal">
+   <div class="funnel" id="funnel">
+    <div class="stage active" data-title="Understand" data-copy="Start with business goals, market research, competitors, customer needs and the commercial context."><div class="stage-dot">01</div><b>Understand</b><small>Research & context</small></div>
+    <div class="stage" data-title="Attract" data-copy="Choose the right audiences and channels. Build discoverability and create relevant demand through content, search, paid and community."><div class="stage-dot">02</div><b>Attract</b><small>Reach & demand</small></div>
+    <div class="stage" data-title="Convert" data-copy="Make the journey clearer. Align landing pages, messaging, offers and sales handoffs to turn intent into action."><div class="stage-dot">03</div><b>Convert</b><small>Funnel & experience</small></div>
+    <div class="stage" data-title="Retain" data-copy="Improve activation, engagement and lifecycle communication so customers continue to find value."><div class="stage-dot">04</div><b>Retain</b><small>Lifecycle & value</small></div>
+    <div class="stage" data-title="Measure" data-copy="Track meaningful outcomes, learn from performance and prioritise the next set of improvements."><div class="stage-dot">05</div><b>Measure</b><small>Analytics & learning</small></div>
+   </div>
+   <div class="stage-detail"><strong id="stageTitle">Understand</strong><p id="stageCopy">Start with business goals, market research, competitors, customer needs and the commercial context.</p></div>
+  </div>
+  <div class="cap-grid">
+   <div class="cap-card reveal"><span class="num">01 / STRATEGY</span><h3>Growth strategy</h3><p>Research, positioning, prioritisation and roadmaps.</p></div>
+   <div class="cap-card reveal"><span class="num">02 / ACQUISITION</span><h3>SEO & organic growth</h3><p>Technical SEO, content systems, ASO and AEO foundations.</p></div>
+   <div class="cap-card reveal"><span class="num">03 / DEMAND</span><h3>Performance & ABM</h3><p>Paid channel strategy, account targeting and demand programmes.</p></div>
+   <div class="cap-card reveal"><span class="num">04 / EXPERIENCE</span><h3>Funnel & conversion</h3><p>Landing pages, journeys, CRO and activation.</p></div>
+   <div class="cap-card reveal"><span class="num">05 / LIFECYCLE</span><h3>Retention & engagement</h3><p>Lifecycle campaigns, segmentation and customer communication.</p></div>
+   <div class="cap-card reveal"><span class="num">06 / ANALYTICS</span><h3>Measurement</h3><p>GA4, GSC, GTM, reporting and performance analysis.</p></div>
+   <div class="cap-card reveal"><span class="num">07 / LEADERSHIP</span><h3>Team leadership</h3><p>Hiring input, coaching, operating cadence and delivery.</p></div>
+   <div class="cap-card reveal"><span class="num">08 / OPERATIONS</span><h3>Marketing operations</h3><p>Workflow design, tools, collaboration and execution systems.</p></div>
+  </div>
+  <div class="chart-wrap reveal">
+   <div class="chart-head"><strong>Branch: organic traffic growth</strong><span>Illustrative trend using reported start and end values</span></div>
+   <svg class="chart-svg" viewBox="0 0 900 245" role="img" aria-label="Organic daily website visits grew from approximately zero to approximately seven thousand">
+    <defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#efa63f" stop-opacity=".24"/><stop offset="1" stop-color="#efa63f" stop-opacity="0"/></linearGradient></defs>
+    <line class="gridline" x1="42" y1="35" x2="870" y2="35"/><line class="gridline" x1="42" y1="88" x2="870" y2="88"/><line class="gridline" x1="42" y1="141" x2="870" y2="141"/><line class="gridline" x1="42" y1="194" x2="870" y2="194"/>
+    <path class="area" d="M42 194 C125 194 140 181 205 179 S315 165 370 151 S475 135 535 112 S655 91 710 68 S815 48 870 35 L870 194 L42 194Z"/>
+    <path class="line" d="M42 194 C125 194 140 181 205 179 S315 165 370 151 S475 135 535 112 S655 91 710 68 S815 48 870 35"/>
+    <circle cx="42" cy="194" r="6" data-tip="Starting point: effectively zero daily organic visits"/><circle cx="870" cy="35" r="6" data-tip="End point: approximately 7,000 daily organic visits"/>
+    <g fill="#858e9b" font-size="10"><text x="42" y="222">Start</text><text x="830" y="222">End</text><text x="8" y="198">0</text><text x="4" y="39">7K</text></g>
+   </svg>
+   <div class="chart-legend"><span><i></i>Daily organic website visits</span><span>Hover over the data points for context</span></div>
+   <div class="tooltip" id="chartTip">Approximate historical figures, not a month-by-month audited series.</div>
+  </div>
+ </div>
+</section>
+
+<section id="resources">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div><div class="kicker">Tools, learning & direction</div><h2>Tools are useful.<br><em>Judgement matters more.</em></h2></div>
+   <p>The platforms support the work. The value comes from knowing what problem needs solving, what to prioritise and how to bring people together to deliver it.</p>
+  </div>
+  <div class="resource-grid">
+   <div class="resource-panel reveal">
+    <h3>Tools & platforms</h3>
+    <div class="tool-list"><span class="tool">Google Analytics</span><span class="tool">Google Search Console</span><span class="tool">Google Tag Manager</span><span class="tool">Ahrefs</span><span class="tool">SEMrush</span><span class="tool">Screaming Frog</span><span class="tool">Google Play Console</span><span class="tool">AppTweak</span><span class="tool">HubSpot</span><span class="tool">ZoomInfo</span><span class="tool">RollWorks</span><span class="tool">LinkedIn Sales Navigator</span><span class="tool">Expandi</span><span class="tool">Close.io</span><span class="tool">MoEngage</span><span class="tool">ClickUp</span><span class="tool">Trello</span><span class="tool">Smartsheet</span></div>
+   </div>
+   <div class="resource-panel reveal">
+    <h3>Learning & credentials</h3>
+    <div class="credential"><span>ZoomInfo MarketingOS Certification</span><span>Certification</span></div>
+    <div class="credential"><span>Advanced AI for Marketing</span><span>Young Urban Project · 2026</span></div>
+    <div class="credential"><span>Master's in Journalism & Mass Communication</span><span>CCS University</span></div>
+    <div class="credential"><span>BSc · Physics, Chemistry & Mathematics</span><span>Kumaun University</span></div>
+   </div>
+  </div>
+  <div class="next-chapter reveal">
+   <div class="kicker">My next chapter</div>
+   <h3>Different audiences. New challenges. Meaningful work.</h3>
+   <p>Open to growth and marketing leadership opportunities across B2B, B2C and D2C. Beyond work, I want to develop D-Talks as a useful media platform, write a book sharing practical lessons, and contribute time and skills to an NGO or community initiative.</p>
+   <div class="next-tags"><span>B2B</span><span>B2C</span><span>D2C</span><span>D-Talks</span><span>Writing</span><span>Community contribution</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about-grid">
+  <div class="about-photo reveal"><img src="assets/diwas-outdoor.webp" alt="Diwas Tripathi exploring a mountain trail"></div>
+  <div class="about-copy reveal">
+   <div class="kicker">A little about me</div>
+   <h2>Strategy-minded.<br><em>Execution-focused.</em></h2>
+   <p>I’m a growth marketing professional with experience across organic acquisition, account-based marketing, multi-site SEO, digital campaigns and marketing team leadership. My work starts with understanding the business problem, researching the market and choosing a practical path to measurable progress.</p>
+   <p>I enjoy building the system behind the campaign: setting priorities, aligning teams, improving processes and staying close enough to execution to know what is really happening.</p>
+   <div class="about-facts">
+    <div class="fact"><strong>9+ years</strong><span>Marketing experience</span></div>
+    <div class="fact"><strong>Strategy</strong><span>Core strength</span></div>
+    <div class="fact"><strong>Hands-on</strong><span>Leadership approach</span></div>
+   </div>
+   <div class="about-bottom"><span>Based in India · Open to relevant opportunities</span><a class="btn btn-outline" href="about.html">More about me ↗</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="connect">
+ <div class="wrap">
+  <div class="connect-box reveal">
+   <div class="connect-copy">
+    <div class="kicker">Open to new opportunities</div>
+    <h2>Let's build<br><span>what's next.</span></h2>
+    <p>I’m open to conversations with teams looking for thoughtful growth strategy, strong marketing execution and collaborative leadership across B2B, B2C and D2C.</p>
+    <div class="tags"><span>B2B</span><span>B2C</span><span>D2C</span><span>Growth & Marketing Leadership</span></div>
+    <div class="hero-actions"><a class="btn btn-primary" href="contact.html">Start a conversation ↗</a><a class="btn btn-outline" href="resources.html">View resume & resources ↓</a></div>
+   </div>
+   <div class="connect-art" aria-hidden="true"><div class="connect-orbit"></div><div class="connect-core"></div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="footer-top">
+   <div class="footer-brand"><a class="logo" href="index.html" aria-label="D-talks home"><img src="assets/d-talks-logo.webp" alt="D-talks: Conversations, Perspectives, Stories"></a><p>Diwas Tripathi · Growth Marketing Leader<br>Growth is the goal. Building the engine behind it is the job.</p></div>
+   <nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="case-studies/index.html">Case studies</a><a href="capabilities.html">Capabilities</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></nav>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Diwas Tripathi. All rights reserved.</span><span><a href="https://www.linkedin.com/in/diwas-tripathi/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="mailto:diwastripathi@gmail.com">Email</a> · India</span></div>
+ </div>
+</footer>
+
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+const stages=[...document.querySelectorAll('.stage')];
+stages.forEach(stage=>stage.addEventListener('mouseenter',()=>activateStage(stage)));
+stages.forEach(stage=>stage.addEventListener('click',()=>activateStage(stage)));
+function activateStage(stage){
+ stages.forEach(s=>s.classList.remove('active'));
+ stage.classList.add('active');
+ document.getElementById('stageTitle').textContent=stage.dataset.title;
+ document.getElementById('stageCopy').textContent=stage.dataset.copy;
+}
+
+document.querySelectorAll('.chart-svg circle').forEach(point=>{
+ point.addEventListener('mouseenter',()=>document.getElementById('chartTip').textContent=point.dataset.tip);
+ point.addEventListener('focus',()=>document.getElementById('chartTip').textContent=point.dataset.tip);
+});
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional experience and growth marketing leadership journey of Diwas Tripathi.">
+  <title>Experience | Diwas Tripathi</title>
+  <style>
+    :root {
+      --ink: #17212b;
+      --muted: #64717e;
+      --paper: #f5f7f8;
+      --white: #ffffff;
+      --line: #dce3e8;
+      --accent: #176b69;
+      --accent-soft: #e5f1ef;
+      --navy: #142a39;
+      --gold: #d7a85a;
+      --shadow: 0 18px 50px rgba(20, 42, 57, .09);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1160px, calc(100% - 44px)); margin: 0 auto; }
+    .site-header {
+      height: 78px; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid rgba(220,227,232,.8); background: rgba(255,255,255,.92);
+      position: relative; z-index: 5;
+    }
+    .brand { font-size: 1.55rem; font-weight: 850; letter-spacing: -.08em; color: var(--navy); }
+    .brand span { color: var(--accent); }
+    nav { display: flex; align-items: center; gap: 27px; font-size: .88rem; color: #53616d; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+    .nav-cta { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--navy); }
+    .hero {
+      background: var(--navy); color: white; overflow: hidden; position: relative;
+      padding: 82px 0 74px;
+    }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; border: 1px solid rgba(255,255,255,.12); border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::before { width: 520px; height: 520px; right: -120px; top: -250px; }
+    .hero::after { width: 370px; height: 370px; right: -45px; top: -175px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 55px; align-items: center; position: relative; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 750; color: #8fc5bd; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.3rem); line-height: .99; letter-spacing: -.065em; margin: 18px 0 22px; max-width: 720px; }
+    .hero p { color: #c5d0d6; font-size: 1.05rem; max-width: 600px; margin: 0; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 999px; font-weight: 700; font-size: .88rem; }
+    .button.primary { background: #d7e9e5; color: var(--navy); }
+    .button.secondary { border: 1px solid rgba(255,255,255,.28); color: white; }
+    .hero-visual { min-height: 310px; position: relative; display: grid; place-items: center; }
+    .orbit { width: 300px; height: 300px; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; position: absolute; }
+    .orbit::before { content: ""; position: absolute; inset: 28px; border: 1px dashed rgba(255,255,255,.18); border-radius: 50%; }
+    .orbit-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--gold); position: absolute; top: 38px; right: 43px; box-shadow: 0 0 0 8px rgba(215,168,90,.13); }
+    .visual-card {
+      width: min(340px, 100%); background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18);
+      border-radius: 20px; padding: 24px; backdrop-filter: blur(8px); box-shadow: 0 20px 60px rgba(0,0,0,.18);
+      position: relative;
+    }
+    .visual-card small { color: #a9c2c7; text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; }
+    .visual-card strong { display: block; font-size: 2.7rem; letter-spacing: -.06em; margin: 7px 0 0; }
+    .visual-card p { font-size: .86rem; margin-top: 0; }
+    .mini-bars { display: flex; align-items: end; gap: 9px; height: 62px; margin-top: 24px; }
+    .mini-bars i { display: block; flex: 1; border-radius: 5px 5px 2px 2px; background: linear-gradient(180deg,#8fc5bd,#397e7a); }
+    .mini-bars i:nth-child(1){height:28%}.mini-bars i:nth-child(2){height:42%}.mini-bars i:nth-child(3){height:37%}.mini-bars i:nth-child(4){height:61%}.mini-bars i:nth-child(5){height:72%}.mini-bars i:nth-child(6){height:88%}.mini-bars i:nth-child(7){height:100%}
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin-top: -30px; position: relative; z-index: 2; }
+    .stat { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; box-shadow: var(--shadow); }
+    .stat strong { display: block; font-size: 1.75rem; letter-spacing: -.06em; color: var(--navy); }
+    .stat span { color: var(--muted); font-size: .78rem; }
+    section.content { padding: 86px 0; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 34px; }
+    .section-heading h2 { font-size: clamp(2rem,4vw,3rem); line-height: 1.05; letter-spacing: -.06em; margin: 8px 0 0; }
+    .section-heading p { max-width: 440px; margin: 0; color: var(--muted); font-size: .94rem; }
+    .section-kicker { color: var(--accent); font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 800; }
+    .timeline { position: relative; margin-left: 9px; }
+    .timeline::before { content: ""; position: absolute; left: 10px; top: 10px; bottom: 10px; width: 1px; background: #cbd7dc; }
+    .job { display: grid; grid-template-columns: 190px 1fr; gap: 32px; position: relative; padding: 0 0 38px 42px; }
+    .job:last-child { padding-bottom: 0; }
+    .job::before { content: ""; position: absolute; left: 3px; top: 7px; width: 15px; height: 15px; border-radius: 50%; background: var(--accent); border: 4px solid var(--paper); box-shadow: 0 0 0 1px #9bb9b6; }
+    .job-date { color: var(--muted); font-size: .82rem; padding-top: 3px; }
+    .job-card { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 25px 28px; box-shadow: 0 8px 28px rgba(20,42,57,.04); }
+    .job-top { display: flex; justify-content: space-between; gap: 20px; align-items: start; }
+    .job h3 { margin: 0; font-size: 1.22rem; letter-spacing: -.03em; }
+    .company { color: var(--accent); font-weight: 700; font-size: .9rem; margin-top: 3px; }
+    .job-tag { white-space: nowrap; border-radius: 999px; padding: 6px 10px; background: var(--accent-soft); color: #286763; font-size: .7rem; font-weight: 750; }
+    .job-card p { color: var(--muted); margin: 15px 0 12px; font-size: .91rem; }
+    .job-card ul { margin: 0; padding-left: 18px; color: #43515d; font-size: .87rem; }
+    .job-card li { margin: 6px 0; padding-left: 3px; }
+    .progression { margin-top: 17px; padding: 13px 15px; background: #f3f7f7; border-radius: 12px; color: #40545c; font-size: .82rem; }
+    .progression b { color: var(--navy); }
+    .early-career { background: #edf2f3; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .early-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: start; }
+    .early-grid h2 { font-size: clamp(2rem,4vw,2.8rem); line-height: 1.05; letter-spacing: -.06em; margin: 8px 0 14px; }
+    .early-grid p { color: var(--muted); margin: 0; }
+    .early-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .early-item { background: white; border: 1px solid var(--line); padding: 17px 18px; border-radius: 14px; }
+    .early-item strong { display: block; font-size: .95rem; }
+    .early-item span { display: block; color: var(--muted); font-size: .78rem; margin-top: 3px; }
+    .principles { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .principle { padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: white; }
+    .principle .num { color: var(--accent); font-size: .74rem; font-weight: 800; letter-spacing: .1em; }
+    .principle h3 { margin: 10px 0 8px; font-size: 1.08rem; }
+    .principle p { margin: 0; color: var(--muted); font-size: .87rem; }
+    .cta { background: var(--navy); color: white; border-radius: 24px; padding: 42px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .cta h2 { margin: 0 0 8px; font-size: clamp(1.7rem,3vw,2.5rem); letter-spacing: -.05em; }
+    .cta p { color: #c4d0d5; margin: 0; max-width: 620px; font-size: .9rem; }
+    .cta .button { background: #d7e9e5; color: var(--navy); flex-shrink: 0; }
+    footer { padding: 30px 0; border-top: 1px solid var(--line); background: white; }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; color: var(--muted); font-size: .8rem; }
+    .copyright { color: #87929a; font-size: .75rem; margin-top: 12px; }
+    @media (max-width: 850px) {
+      nav { gap: 14px; } nav a:not(.nav-cta) { display: none; }
+      .hero-grid,.early-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-visual { min-height: 270px; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .job { grid-template-columns: 1fr; gap: 8px; }
+      .job-date { padding-left: 0; }
+      .principles { grid-template-columns: 1fr; }
+      .section-heading { display: block; } .section-heading p { margin-top: 15px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 30px, 1160px); }
+      .hero { padding: 60px 0 60px; }
+      .stats { gap: 9px; }
+      .stat { padding: 16px 14px; }
+      .stat strong { font-size: 1.45rem; }
+      section.content { padding: 64px 0; }
+      .job-card { padding: 20px; }
+      .job-top { display: block; }
+      .job-tag { display: inline-block; margin-top: 10px; }
+      .early-list { grid-template-columns: 1fr; }
+      .cta { padding: 28px 23px; display: block; }
+      .cta .button { margin-top: 22px; }
+      .footer-row { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+<link rel="icon" type="image/webp" href="assets/d-talks-logo.webp">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <a class="brand" href="index.html" aria-label="Diwas Tripathi home"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html" aria-current="page">Experience</a>
+        <a href="case-studies/index.html">Case Studies</a>
+        <a href="resources.html">Resources</a>
+        <a class="nav-cta" href="contact.html">Let's connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Experience &amp; impact</div>
+          <h1>9+ years of building growth.</h1>
+          <p>From hands-on digital execution to leading teams and building growth systems, my work has connected strategy, people, channels and measurable business outcomes.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="assets/Diwas_Tripathi_CV.pdf" target="_blank" rel="noopener">View résumé</a>
+            <a class="button secondary" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Decorative growth analytics illustration">
+          <div class="orbit"><span class="orbit-dot"></span></div>
+          <div class="visual-card">
+            <small>Career snapshot</small>
+            <strong>9+ years</strong>
+            <p>Across growth marketing, SEO, ASO, ABM, content and team leadership.</p>
+            <div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="stats" aria-label="Career highlights">
+        <div class="stat"><strong>9+</strong><span>Years of experience</span></div>
+        <div class="stat"><strong>42</strong><span>Client accounts supported at Seasia</span></div>
+        <div class="stat"><strong>17</strong><span>Websites across Flatworld SEO operations</span></div>
+        <div class="stat"><strong>2</strong><span>Career promotions at Seasia</span></div>
+      </div>
+    </div>
+
+    <section class="content">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker">The journey</div><h2>Professional experience</h2></div>
+          <p>A progression through content, digital marketing, growth strategy and team leadership, with hands-on involvement throughout.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="job">
+            <div class="job-date">Sep 2025 - Aug 2026</div>
+            <div class="job-card">
+              <div class="job-top"><div><h3>Marketing Manager</h3><div class="company">Branch International</div></div><span class="job-tag">Growth &amp; acquisition</span></div>
+              <p>Owned key organic growth and digital engagement workstreams, with a focus on improving discoverability and strengthening the web-to-app acquisition journey.</p>
+              <ul>
+                <li>Built the website SEO function from the ground up, covering keyword strategy, information architecture, technical recommendations, content planning and optimisation.</li>
+                <li>Led Google Play Store ASO for the main listing and custom store listings, coordinating briefs, copy, creative reviews and performance analysis.</li>
+                <li>Planned and executed audience retargeting campaigns through MoEngage, and owned social media and brand activity.</li>
+                <li>Provided paid-media recommendations on audience insights, channel mix, custom store listing alignment and budget allocation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="job-date">Nov 2024 - Mar 2025</div>
+            <div class="job-card">
+              <div class="job-top"><div><h3>Marketing role</h3><div class="company">upGrad KnowledgeHut</div></div><span class="job-tag">Marketing</span></div>
+              <p>Contributed to marketing initiatives during a short tenure. The specific designation and project-level outcomes are intentionally not overstated here.</p>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="job-date">Nov 2022 - Jul 2024</div>
+            <div class="job-card">
+              <div class="job-top"><div><h3>Assistant Manager - Online Marketing</h3><div class="company">Flatworld Solutions</div></div><span class="job-tag">SEO &amp; ABM</span></div>
+              <p>Worked across multi-site SEO operations and account-based marketing for a US-focused business process outsourcing company.</p>
+              <ul>
+                <li>Led day-to-day SEO operations across 17 websites, coordinating a team of SEO executives and writers with design and development support.</li>
+                <li>Transitioned into ABM programmes across Healthcare, Engineering Services and Insurance Backoffice.</li>
+                <li>Trained and onboarded five ABM executives, and helped operationalise account selection, buying-committee research, engagement scoring and campaign workflows.</li>
+                <li>Worked with HubSpot, ZoomInfo, RollWorks, LinkedIn Sales Navigator, Expandi and Close.io to connect marketing engagement with sales follow-up.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="job-date">Jul 2022 - Aug 2022</div>
+            <div class="job-card">
+              <div class="job-top"><div><h3>Marketing role</h3><div class="company">ATL</div></div><span class="job-tag">Marketing</span></div>
+              <p>A short professional stint between Flatworld Solutions and upGrad KnowledgeHut.</p>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="job-date">Apr 2018 - Apr 2022</div>
+            <div class="job-card">
+              <div class="job-top"><div><h3>Assistant Manager - Digital Marketing</h3><div class="company">Seasia Infotech</div></div><span class="job-tag">Team &amp; growth leadership</span></div>
+              <p>Progressed through three roles, eventually leading a central marketing team supporting in-house initiatives and client portfolios.</p>
+              <ul>
+                <li>Led a central marketing organisation of 37 people across SEO, content, PPC and ASO, working with six team leads on monthly, quarterly and annual KPIs.</li>
+                <li>Supported delivery across 42 client accounts and six in-house lead-generation projects.</li>
+                <li>Contributed to proposals, discovery calls, pitches, RFP responses, solution planning and client-facing commercial discussions.</li>
+                <li>Helped improve operating discipline through structured reviews, performance management and the introduction of ClickUp for project visibility and workflow coordination.</li>
+                <li>Worked hands-on across website strategy, content, CMS publishing, metadata, internal linking, analytics and optimisation.</li>
+              </ul>
+              <div class="progression"><b>Role progression:</b> Content Writer (Apr 2018) → Content Lead (Jan 2019) → Assistant Manager - Digital Marketing (Mar 2020). Promoted twice.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content early-career">
+      <div class="wrap early-grid">
+        <div>
+          <div class="section-kicker">Earlier chapters</div>
+          <h2>Where the foundation was built.</h2>
+          <p>Early roles across digital content, publishing and marketing helped build the practical foundation for the work that followed.</p>
+        </div>
+        <div class="early-list">
+          <div class="early-item"><strong>Asclique</strong><span>Apr 2017 - Apr 2018</span></div>
+          <div class="early-item"><strong>CareerGuide</strong><span>Sep 2016 - Mar 2017</span></div>
+          <div class="early-item"><strong>Cric Spider</strong><span>Jan 2016 - Sep 2016</span></div>
+          <div class="early-item"><strong>Blinkit (formerly Grofers)</strong><span>Jul 2015 - Dec 2015</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker">How I work</div><h2>From business goal to growth system.</h2></div>
+          <p>I bring structure to ambiguity, then stay close to execution and measurement.</p>
+        </div>
+        <div class="principles">
+          <article class="principle"><div class="num">01 / UNDERSTAND</div><h3>Start with the business</h3><p>Clarify the commercial goal, market context, customer, competitive landscape and the actual problem to solve.</p></article>
+          <article class="principle"><div class="num">02 / BUILD</div><h3>Design the growth engine</h3><p>Define the ICP, funnel, channel mix, priorities, owners and dependencies before committing resources.</p></article>
+          <article class="principle"><div class="num">03 / IMPROVE</div><h3>Measure and adapt</h3><p>Track meaningful outcomes, identify friction, run experiments and build repeatable systems that compound.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta">
+          <div><h2>Looking for a growth-minded marketing leader?</h2><p>Open to opportunities across B2B, B2C and D2C, where strategy, execution and team leadership need to work together.</p></div>
+          <a class="button" href="contact.html">Let's connect</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="index.html" aria-label="Diwas Tripathi home"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="case-studies/index.html">Case Studies</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> Diwas Tripathi. All rights reserved.</div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
