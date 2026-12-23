@@ -29,12 +29,30 @@ h2{font-size:1.48rem;letter-spacing:-.045em;margin:7px 0 13px}h3{font-size:1rem;
 footer{border-top:1px solid var(--line);padding:27px 0;background:#050c12}.footrow{display:flex;justify-content:space-between;align-items:center;gap:20px}.footlinks{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.78rem}.copy{color:#71818b;font-size:.72rem;margin-top:12px}
 @media(max-width:850px){nav{gap:13px}nav a:not(.nav-cta){display:none}.layout{grid-template-columns:1fr}.meta{grid-template-columns:1fr 1fr}.meta-item:nth-child(2){border:0}.process{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.hero{padding-top:22px}.meta{gap:14px 8px}.meta-item{padding-right:7px}.process{grid-template-columns:1fr 1fr}.goal-grid{grid-template-columns:1fr}.asset-grid{grid-template-columns:1fr 1fr}.pager{align-items:flex-start;flex-direction:column}.footrow{align-items:flex-start;flex-direction:column}}
+
+/* Shared header: matched to the approved homepage and About-page navigation */
+header{height:78px!important;position:sticky!important;top:0!important;z-index:50!important;background:rgba(11,13,18,.88)!important;backdrop-filter:blur(16px)!important;border-bottom:1px solid rgba(255,255,255,.09)!important;display:block!important;padding:0!important}
+header .wrap.nav{height:100%!important;width:min(1220px,calc(100% - 64px))!important;margin:0 auto!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important}
+header .logo{display:flex!important;align-items:center!important;line-height:0!important;flex:0 0 auto!important}
+header .logo img{display:block!important;width:158px!important;height:auto!important;max-height:54px!important;object-fit:contain!important;object-position:left center!important}
+header .navlinks{display:flex!important;position:static!important;align-items:center!important;justify-content:flex-end!important;flex-direction:row!important;flex-wrap:nowrap!important;gap:29px!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;font-size:12px!important;color:#c2c8d1!important;max-width:none!important}
+header .navlinks a{padding:0!important;color:inherit!important;text-decoration:none!important;white-space:nowrap!important;transition:color .2s!important}
+header .navlinks a:hover,header .navlinks a[aria-current="page"]{color:var(--amber2,#ffd18a)!important}
+header .navlinks .nav-cta{padding:10px 15px!important;border:1px solid var(--amber,#efa63f)!important;border-radius:4px!important;color:var(--amber2,#ffd18a)!important}
+header .menu-btn{display:none!important;background:none!important;border:1px solid var(--line,#303744)!important;color:#fff!important;padding:8px 11px!important;border-radius:5px!important;cursor:pointer!important}
+@media(max-width:900px){header .wrap.nav{width:min(1220px,calc(100% - 42px))!important}header .navlinks{gap:15px!important}header .logo img{width:142px!important}}
+@media(max-width:680px){header{height:68px!important}header .wrap.nav{width:calc(100% - 36px)!important}header .logo img{width:132px!important}header .menu-btn{display:block!important}header .navlinks{display:none!important;position:absolute!important;top:68px!important;left:0!important;right:0!important;background:#11151c!important;border-bottom:1px solid var(--line,#303744)!important;padding:20px!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important}header .navlinks.open{display:flex!important}header .navlinks a{padding:7px 0!important}header .navlinks .nav-cta{text-align:center!important}}
 </style></head>
 <body>
-<header><div class="wrap head">
-<a class="brand" href="../index.html" aria-label="Diwas Tripathi home"><img src="../assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
-<nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a href="index.html" aria-current="page">Case Studies⌄</a><a href="../capabilities.html">Capabilities</a><a href="../resources.html">Resources</a><a class="nav-cta" href="../contact.html">Let's Connect ↗</a></nav>
-</div></header>
+<header>
+<div class="wrap nav">
+<a aria-label="D-talks, Diwas Tripathi home" class="logo" href="../index.html"><img alt="D-talks: Conversations, Perspectives, Stories" src="../assets/d-talks-logo.webp"/></a>
+<button aria-label="Open navigation" class="menu-btn" id="menuBtn">Menu ☰</button>
+<nav aria-label="Main navigation" class="navlinks" id="navlinks">
+<a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a aria-current="page" href="index.html">Case Studies</a><a href="../capabilities.html">Capabilities</a><a href="../resources.html">Resources</a><a class="nav-cta" href="../contact.html">Let's connect ↗</a>
+</nav>
+</div>
+</header>
 <section class="hero"><div class="wrap">
 <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="index.html">Case Studies</a><span>›</span>RCM Services - ABM Campaign</div>
 <span class="tag">B2B · ABM · Healthcare · Demand Generation</span>
@@ -123,4 +141,8 @@ footer{border-top:1px solid var(--line);padding:27px 0;background:#050c12}.footr
 </main>
 <footer><div class="wrap"><div class="footrow"><a class="brand" href="../index.html"><img src="../assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a><div class="footlinks"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a href="index.html">Case Studies</a><a href="../resources.html">Resources</a><a href="../contact.html">Contact</a></div></div><div class="copy">© <span id="year"></span> Diwas Tripathi. All rights reserved.</div></div></footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script>
+// Shared responsive navigation
+(()=>{const b=document.getElementById('menuBtn');const n=document.getElementById('navlinks');if(b&&n){b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');}));}})();
+</script>
 </body></html>
