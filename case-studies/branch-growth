@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Branch International case study covering website SEO, organic acquisition and Google Play ASO.">
+<title>Branch | Organic Growth &amp; ASO | Diwas Tripathi</title>
+<style>
+:root{--bg:#071017;--panel:#101d27;--panel2:#142430;--ink:#f4f7f8;--muted:#a9b7bf;--line:#2a3b46;--yellow:#f4c51b;--teal:#78bcb4;--branch:#e9f4f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 44px));margin:auto}header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#08121a}.head{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.6rem;font-weight:900;letter-spacing:-.08em}.brand span{color:var(--yellow)}nav{display:flex;gap:25px;align-items:center;color:#c5d0d5;font-size:.85rem}nav a:hover,nav a[aria-current=page]{color:var(--yellow)}.nav-cta{border:1px solid var(--yellow);border-radius:999px;padding:9px 15px;color:var(--yellow)}
+.hero{padding:27px 0 34px;background:radial-gradient(ellipse at 86% 20%,rgba(73,154,145,.24),transparent 33%),linear-gradient(110deg,#08131d,#122a39 75%,#0a1923);border-bottom:1px solid var(--line);position:relative;overflow:hidden}.breadcrumb{font-size:.76rem;color:var(--muted);margin-bottom:23px}.breadcrumb span{color:var(--yellow);padding:0 8px}
+.tag{display:inline-block;border:1px solid var(--yellow);border-radius:999px;padding:5px 11px;color:#f8d64c;font-size:.7rem;font-weight:800;letter-spacing:.03em}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+h1{font-size:clamp(2.5rem,5.3vw,4.35rem);line-height:1.02;letter-spacing:-.065em;max-width:740px;margin:15px 0 13px}h1 em{font-style:normal;color:var(--yellow)}.lede{max-width:680px;color:#c5d0d5;font-size:1rem;margin:0}
+.brand-panel{background:rgba(255,255,255,.96);border-radius:18px;padding:23px 24px;color:#163d36;display:flex;align-items:center;justify-content:center;min-height:130px;box-shadow:0 16px 42px rgba(0,0,0,.2)}
+.branch-logo{display:block;width:150px;max-width:100%;height:auto;object-fit:contain}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.meta-item{display:flex;gap:12px;padding-right:14px;border-right:1px solid rgba(220,230,235,.25)}.meta-item:last-child{border:0}.meta-icon{font-size:1.35rem;color:var(--yellow)}.meta strong{display:block;font-size:.82rem}.meta small{display:block;color:#c3cdd2;font-size:.76rem;margin-top:3px}
+main{padding:40px 0 76px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.85fr);gap:32px}.section{padding:0 0 26px;margin-bottom:25px;border-bottom:1px solid var(--line)}.section:last-child{border:0}.kicker{color:var(--yellow);font-size:.69rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}h2{font-size:1.48rem;letter-spacing:-.045em;margin:7px 0 13px}h3{font-size:1rem;margin:0 0 7px}.section p{color:#c0cbd1;font-size:.88rem;margin:0 0 11px}.section ul{margin:9px 0 0;padding-left:19px;color:#c0cbd1;font-size:.85rem}.section li{margin:7px 0;padding-left:3px}
+.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.goal{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:.82rem;color:#d6dfe3}.goal b{color:var(--yellow);display:block;font-size:.72rem;letter-spacing:.08em;margin-bottom:4px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}.step{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px 10px;text-align:center}.step .num{color:var(--yellow);font-weight:900;font-size:.78rem}.step strong{display:block;font-size:.75rem;line-height:1.25;margin:7px 0}.step small{display:block;color:var(--muted);font-size:.68rem;line-height:1.4}
+.result-box{border:1px solid var(--yellow);border-radius:17px;padding:21px;background:radial-gradient(ellipse at top right,rgba(244,197,27,.13),transparent 55%),#111e27;box-shadow:0 10px 38px rgba(0,0,0,.2)}.result-box h2{margin-top:0}.results{display:grid;grid-template-columns:1fr 1fr}.result{padding:14px 10px;border-top:1px solid var(--line)}.result:nth-child(odd){border-right:1px solid var(--line);padding-left:0}.result:nth-child(even){padding-left:16px}.result strong{display:block;font-size:1.75rem;letter-spacing:-.06em;color:white}.result span{font-size:.75rem;color:var(--muted);display:block;line-height:1.35}
+.funnel-note{color:#9eacb4;font-size:.68rem;margin:12px 0 0}.side-section{padding:24px 4px 0}.side-section h2{font-size:1.25rem}.takeaway{display:flex;gap:10px;margin:12px 0;color:#c5d0d5;font-size:.82rem}.tick{color:var(--yellow);font-weight:900}
+.contribution{background:#0d1b24;border:1px solid var(--line);border-radius:15px;padding:18px;margin-top:22px}.contribution h3{color:var(--yellow)}.contribution p{font-size:.8rem;color:var(--muted);margin:0}.disclaimer{font-size:.7rem;color:#82929c;margin-top:13px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:30px;align-items:center}.back{color:var(--yellow);font-size:.82rem;font-weight:750}.next{border:1px solid #52636d;border-radius:12px;padding:12px 15px;max-width:330px}.next small{display:block;color:var(--muted);font-size:.67rem}.next strong{color:var(--yellow);font-size:.84rem}
+footer{border-top:1px solid var(--line);padding:27px 0;background:#050c12}.footrow{display:flex;justify-content:space-between;align-items:center;gap:20px}.footlinks{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.78rem}.copy{color:#71818b;font-size:.72rem;margin-top:12px}
+@media(max-width:850px){nav{gap:13px}nav a:not(.nav-cta){display:none}.layout{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}.brand-panel{max-width:280px}.meta{grid-template-columns:1fr 1fr}.meta-item:nth-child(2){border:0}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.hero{padding-top:22px}.meta{gap:14px 8px}.meta-item{padding-right:7px}.goal-grid{grid-template-columns:1fr}.pager{align-items:flex-start;flex-direction:column}.footrow{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body>
+<header><div class="wrap head"><a class="brand" href="../index.html" aria-label="Diwas Tripathi home"><img src="../assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
+<nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a href="index.html" aria-current="page">Case Studies⌄</a><a href="../capabilities.html">Capabilities</a><a href="../resources.html">Resources</a><a class="nav-cta" href="../contact.html">Let's Connect ↗</a></nav></div></header>
+<section class="hero"><div class="wrap">
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="index.html">Case Studies</a><span>›</span>Branch Organic Growth</div>
+<div class="hero-grid"><div><span class="tag">B2C · Fintech · SEO · Google Play ASO</span>
+<h1>Branch: Building an <em>organic growth engine.</em></h1>
+<p class="lede">A ground-up organic acquisition programme spanning website SEO, Google Play Store optimisation and lifecycle retargeting for a consumer fintech app.</p></div>
+<div class="brand-panel"><img class="branch-logo" src="data:image/webp;base64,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" alt="Branch logo"></div></div>
+<div class="meta">
+<div class="meta-item"><span class="meta-icon">◎</span><div><strong>Business</strong><small>Branch International</small></div></div>
+<div class="meta-item"><span class="meta-icon">◷</span><div><strong>Tenure</strong><small>September 2025 - August 2026</small></div></div>
+<div class="meta-item"><span class="meta-icon">⌕</span><div><strong>Core ownership</strong><small>Website SEO and Google Play ASO</small></div></div>
+<div class="meta-item"><span class="meta-icon">↗</span><div><strong>Growth focus</strong><small>Organic discovery and direct web acquisition</small></div></div>
+</div></div></section>
+<main class="wrap"><div class="layout"><div>
+<section class="section"><div class="kicker">01 / Context</div><h2>Overview</h2>
+<p>Branch is a consumer fintech business with both app-led and web-led acquisition journeys. When I joined, the website had limited organic visibility and there was an opportunity to build a more deliberate SEO operating function while strengthening Google Play discovery.</p>
+<p>The work was split across two distinct growth surfaces: website organic search and Google Play Store discovery. These are reported separately here to avoid mixing website sessions, app-store visits and installs.</p></section>
+<section class="section"><div class="kicker">02 / Objectives</div><h2>What the programme needed to improve</h2>
+<div class="goal-grid">
+<div class="goal"><b>01 · BUILD SEO FOUNDATIONS</b>Establish a repeatable website SEO function despite limited CMS access.</div>
+<div class="goal"><b>02 · GROW DISCOVERY</b>Improve non-brand search visibility and reach users earlier in their decision journey.</div>
+<div class="goal"><b>03 · IMPROVE PLAY STORE</b>Optimise Google Play listing and custom store listings for relevant audiences.</div>
+<div class="goal"><b>04 · SUPPORT CONVERSION</b>Use insights and retargeting to strengthen the path from discovery to application.</div>
+</div></section>
+<section class="section"><div class="kicker">03 / Website SEO</div><h2>Building the SEO function from scratch</h2>
+<p>There was no dedicated CMS workflow for independent publishing, so execution required close coordination with developers. I owned the strategy and detailed implementation instructions, then worked with the technical team to get changes live.</p>
+<ul>
+<li>Created keyword strategy and page-level keyword mapping, aligning search intent with the website's information architecture.</li>
+<li>Developed content direction and briefs, and defined metadata, heading structure, internal linking and URL recommendations.</li>
+<li>Audited technical SEO and site navigation, then prioritised fixes and implementation instructions for developers.</li>
+<li>Reviewed published changes and monitored organic visibility, traffic and acquisition performance.</li>
+</ul></section>
+<section class="section"><div class="kicker">04 / Google Play ASO</div><h2>Improving app-store discovery</h2>
+<p>My ASO ownership was focused on Google Play, not iOS. I managed the main listing and custom store listings, using audience and performance insights to shape the listing experience.</p>
+<ul>
+<li>Managed listing strategy, keyword and copy direction, and custom store listing structure.</li>
+<li>Used Google Play Console and AppTweak to review visibility and performance signals.</li>
+<li>Briefed the creative agency, reviewed visual assets and copy, and provided feedback before approval.</li>
+<li>Connected paid-media recommendations to custom store listing insights, including audience alignment and budget considerations. Paid campaign execution sat with other team members.</li>
+</ul></section>
+<section class="section"><div class="kicker">05 / Measurement &amp; lifecycle</div><h2>Closing gaps in the acquisition journey</h2>
+<p>I also planned and executed retargeting campaigns through MoEngage after discussion and approval, while owning social media and brand activity. Some app-side workflows remained with the Credit team.</p>
+<ul>
+<li>Identified the absence of the Singular Web SDK as a gap in web-to-app attribution and raised the requirement with the vendor.</li>
+<li>The integration was not completed due to commercial and budget constraints. Google Play Console provided partial visibility, but not full user-level web-to-app attribution.</li>
+<li>Used available channel and store-listing insights to inform audience recommendations and improve campaign alignment.</li>
+</ul></section>
+<section class="section"><div class="kicker">06 / Operating model</div><h2>How the work came together</h2>
+<div class="process">
+<div class="step"><span class="num">01</span><strong>Research</strong><small>Search demand, audience and competitor landscape</small></div>
+<div class="step"><span class="num">02</span><strong>Prioritise</strong><small>Technical, content and listing opportunities</small></div>
+<div class="step"><span class="num">03</span><strong>Implement</strong><small>Developer coordination and creative reviews</small></div>
+<div class="step"><span class="num">04</span><strong>Measure</strong><small>Search, store and acquisition performance</small></div>
+</div></section>
+</div>
+<aside>
+<div class="result-box"><div class="kicker">07 / Website outcomes</div><h2>Organic growth, separately measured</h2>
+<div class="results">
+<div class="result"><strong>~3K → 14K</strong><span>Total website visits per day</span></div>
+<div class="result"><strong>~0 → 7K</strong><span>Organic visits per day</span></div>
+<div class="result"><strong>100:0 → 55:45</strong><span>Brand to non-brand organic mix</span></div>
+<div class="result"><strong>0 → ~350</strong><span>Monthly direct web-loan first-time borrowers from organic</span></div>
+</div><p class="funnel-note">Approximate figures based on internal reporting and recollection. Website traffic and direct web-loan outcomes only.</p></div>
+<div class="side-section"><div class="kicker">Scope clarity</div><h2>What these results do, and don't, represent</h2>
+<div class="takeaway"><span class="tick">✓</span><span>Organic traffic refers to website SEO traffic, not app installs.</span></div>
+<div class="takeaway"><span class="tick">✓</span><span>Direct web-loan first-time borrowers are not app conversions.</span></div>
+<div class="takeaway"><span class="tick">✓</span><span>ASO ownership covered Google Play only. Historical ASO metrics are omitted pending revalidation.</span></div>
+<div class="takeaway"><span class="tick">✓</span><span>Paid-media execution was handled by others; my contribution was strategic recommendations.</span></div>
+</div>
+<div class="contribution"><h3>My role and contribution</h3><p>As Marketing Manager, I independently owned website SEO strategy and operations, Google Play ASO, social media and brand activity, and approved MoEngage retargeting campaigns. I coordinated developers and the creative agency, and provided paid-media recommendations. I did not own paid campaign execution or the Singular SDK implementation.</p></div>
+<p class="disclaimer">Figures are approximate and reflect reported outcomes during the role. Website and app-store metrics are deliberately kept separate.</p>
+</aside></div>
+<div class="pager"><a class="back" href="index.html">← Back to Case Studies</a><a class="next" href="seasia-growth.html"><small>Next case study</small><strong>Seasia: Website &amp; Lead Generation →</strong></a></div>
+</main>
+<footer><div class="wrap"><div class="footrow"><a class="brand" href="../index.html"><img src="../assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a><div class="footlinks"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a href="index.html">Case Studies</a><a href="../resources.html">Resources</a><a href="../contact.html">Contact</a></div></div><div class="copy">© <span id="year"></span> Diwas Tripathi. All rights reserved.</div></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
