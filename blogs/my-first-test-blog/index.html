@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My First Test Blog | D-talks</title>
+  <title>How AI Is Changing Digital Marketing \| D-talks | D-talks</title>
   <meta name="description" content="A test article for the D-talks blog automation.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/webp" href="../../assets/d-talks-logo.webp">
@@ -115,7 +115,16 @@
       color: var(--muted);
       font-size: 17px;
     }
-
+.article-cover {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  max-height: 480px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 35px;
+}
     .meta {
       display: flex;
       gap: 22px;
@@ -134,16 +143,33 @@
     }
 
     .article-section { margin-bottom: 58px; }
+    .article-layout-no-toc { grid-template-columns: minmax(0, 780px); }
 
-    .article-section h2 {
+    .section-content h2 {
       color: var(--text);
       font-size: clamp(26px, 3vw, 36px);
       line-height: 1.2;
       letter-spacing: -1px;
-      margin: 0 0 24px;
+      margin: 48px 0 22px;
       padding-bottom: 15px;
       border-bottom: 1px solid var(--line);
     }
+
+    .section-content h3 { font-size: 24px; }
+    .section-content h4 { font-size: 19px; }
+    .section-content img { max-width: 100%; height: auto; border-radius: 10px; margin: 18px 0; }
+    .section-content pre { overflow-x: auto; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+    .section-content pre code { padding: 0; background: transparent; }
+    .section-content del { opacity: .8; }
+    .section-content table { width: 100%; border-collapse: collapse; margin: 24px 0; }
+    .section-content th, .section-content td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; }
+    .section-content th { color: var(--amber2); background: var(--surface); }
+    .table-wrap { overflow-x: auto; }
+    .section-content input[type="checkbox"] { accent-color: var(--amber); }
+    .article-aside a.toc-level-3 { padding-left: 12px; }
+    .article-aside a.toc-level-4,
+    .article-aside a.toc-level-5,
+    .article-aside a.toc-level-6 { padding-left: 22px; }
 
     .section-content {
       color: #c5cbd4;
@@ -324,8 +350,9 @@
       <div class="wrap">
         <a class="back-link" href="../index.html">← Back to all blogs</a>
         <div class="category">Growth Marketing</div>
-        <h1>My First Test Blog</h1>
+        <h1>How AI Is Changing Digital Marketing</h1>
         <p class="excerpt">Testing the Notion to n8n publishing workflow.</p>
+        <img class="article-cover" src="https://ik.imagekit.io/dt244148/d-talks-blogs/funny-pumpkin-head-earphones-with-microphone-sunglasses-call-center_131240-2302.avif" alt="How AI Is Changing Digital Marketing" loading="eager">
         <div class="meta">
           
           <span>D-talks · Diwas Tripathi</span>
@@ -335,22 +362,49 @@
 
     <div class="wrap article-layout">
       <article>
-        
-    <section class="article-section" id="introduction">
-      <h2>Introduction</h2>
-      <div class="section-content"><p>This is my first test article. I am testing the Notion to n8n blog publishing workflow.</p></div>
-    </section>
-  
+        <div class="section-content"><h3 id="1-introduction">1. Introduction</h3>
+<p>Artificial Intelligence (AI) is changing how businesses plan, execute, and measure digital marketing campaigns. From content creation to customer segmentation, AI helps marketing teams improve efficiency and make data-driven decisions. <strong>The objective is not to replace marketers but to help them make better decisions.</strong></p>
+<h3 id="2-main-content">2. Main Content</h3>
+<h4 id="2-1-ai-in-content-marketing">2.1 AI in Content Marketing</h4>
+<p>AI tools can help marketers with:</p>
+<ul><li>Blog topic research</li><li>Content outlines and first drafts</li><li>SEO keyword clustering</li><li>Content optimization</li><li>Social media captions</li></ul>
+<p>For example, a marketing team can use AI to generate multiple content ideas from a single industry report.</p>
+<h4 id="2-2-ai-in-performance-marketing">2.2 AI in Performance Marketing</h4>
+<p>AI can support paid advertising through:</p>
+<ol><li>Audience segmentation</li><li>Campaign optimization</li><li>Creative testing</li><li>Conversion prediction</li><li>Budget allocation</li></ol>
+<p><strong>Important:</strong> Human review is still necessary before making campaign decisions.</p>
+<h4 id="2-3-ai-and-marketing-analytics">2.3 AI and Marketing Analytics</h4>
+<p>AI can help identify patterns in large datasets and highlight opportunities that might otherwise go unnoticed.</p>
+<div class="table-wrap"><table><thead><tr><th>Marketing Metric</th><th>Purpose</th></tr></thead><tbody><tr><td>CTR</td><td>Measures ad engagement</td></tr><tr><td>CVR</td><td>Measures conversion efficiency</td></tr><tr><td>CAC</td><td>Measures acquisition cost</td></tr><tr><td>ROAS</td><td>Measures advertising returns</td></tr></tbody></table></div>
+<h3 id="3-examples-case-studies">3. Examples &amp; Case Studies</h3>
+<h4 id="example-1-content-production">Example 1: Content Production</h4>
+<p>A B2B technology company wants to publish eight blogs every month. Using AI-assisted research and drafting, the content team can reduce repetitive work and spend more time on expert reviews and editorial quality.</p>
+<h4 id="example-2-campaign-optimization">Example 2: Campaign Optimization</h4>
+<p>A company runs campaigns across Google Ads and LinkedIn Ads. By analysing campaign performance, the marketing team can identify which audience segments and creatives generate better-quality leads.</p>
+<blockquote><p>AI-generated recommendations should always be evaluated against actual campaign data.</p></blockquote>
+<h3 id="4-key-takeaways">4. Key Takeaways</h3>
+<ul><li>AI can improve marketing productivity.</li><li>Data quality directly impacts AI-generated insights.</li><li>Human expertise remains essential.</li><li>Automation should support measurable business outcomes.</li><li>Continuous experimentation improves performance.</li></ul>
+<h3 id="5-conclusion">5. Conclusion</h3>
+<p>AI is becoming an important part of modern digital marketing. Businesses that combine automation, reliable data, and human expertise can build more efficient marketing operations. The real opportunity lies in using AI to improve decision-making rather than adopting technology without a clear objective.</p>
+<h3 id="6-references">6. References</h3>
+<ol><li><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">Google Analytics</a></li><li><a href="https://developers.google.com/search" target="_blank" rel="noopener noreferrer">Google Search Central</a></li><li><a href="https://www.hubspot.com/resources" target="_blank" rel="noopener noreferrer">HubSpot Marketing Resources</a></li></ol></div>
 
         <div class="article-bottom">
           <a href="../index.html">← Explore more articles</a>
         </div>
       </article>
 
-      <aside class="article-aside">
-        <strong>IN THIS ARTICLE</strong>
-        <a href="#introduction">Introduction</a>
-      </aside>
+<aside class="article-aside"><strong>IN THIS ARTICLE</strong><a class="toc-level-3" href="#1-introduction">1. Introduction</a>
+<a class="toc-level-3" href="#2-main-content">2. Main Content</a>
+<a class="toc-level-4" href="#2-1-ai-in-content-marketing">2.1 AI in Content Marketing</a>
+<a class="toc-level-4" href="#2-2-ai-in-performance-marketing">2.2 AI in Performance Marketing</a>
+<a class="toc-level-4" href="#2-3-ai-and-marketing-analytics">2.3 AI and Marketing Analytics</a>
+<a class="toc-level-3" href="#3-examples-case-studies">3. Examples &amp; Case Studies</a>
+<a class="toc-level-4" href="#example-1-content-production">Example 1: Content Production</a>
+<a class="toc-level-4" href="#example-2-campaign-optimization">Example 2: Campaign Optimization</a>
+<a class="toc-level-3" href="#4-key-takeaways">4. Key Takeaways</a>
+<a class="toc-level-3" href="#5-conclusion">5. Conclusion</a>
+<a class="toc-level-3" href="#6-references">6. References</a></aside>
     </div>
   </main>
 
