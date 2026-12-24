@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog | D-talks — Diwas Tripathi</title>
+<meta name="description" content="Growth marketing, digital strategy, SEO, analytics and marketing automation insights by Diwas Tripathi.">
+<link rel="icon" href="../assets/d-talks-logo.webp">
+
+<style>
+:root{--bg:#0b0d12;--bg2:#10131a;--surface:#171b23;--text:#f4f5f7;--muted:#aab1bd;--soft:#7f8997;--line:#303744;--amber:#efa63f;--amber2:#ffd18a;--max:1220px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 72px));margin:auto}
+header{height:78px;position:sticky;top:0;background:rgba(11,13,18,.92);backdrop-filter:blur(16px);border-bottom:1px solid #303744;z-index:5}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo img{width:158px;max-height:54px;object-fit:contain}
+.navlinks{display:flex;gap:25px;font-size:12px;color:#c2c8d1}
+.navlinks a:hover,.active{color:var(--amber2)}
+.nav-cta{padding:9px 14px;border:1px solid var(--amber);border-radius:4px;color:var(--amber2)}
+.hero{padding:82px 0 48px;background:radial-gradient(circle at 88% 5%,rgba(239,166,63,.12),transparent 30%)}
+.kicker{color:var(--amber);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.04;letter-spacing:-3px;margin:17px 0}
+.hero h1 em{font-style:normal;color:var(--amber2)}
+.hero p{color:var(--muted);max-width:660px}
+.toolbar{display:flex;justify-content:space-between;gap:15px;margin:20px 0 28px}
+.search{background:var(--surface);border:1px solid var(--line);border-radius:5px;padding:12px;color:white;min-width:280px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{background:var(--surface);border:1px solid var(--line);padding:8px 12px;color:var(--muted);border-radius:4px;cursor:pointer}
+.filter.active{border-color:var(--amber);color:var(--amber2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:linear-gradient(145deg,#191e27,#12161d);transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#8b6739}
+.cover{height:175px;background:radial-gradient(circle at 75% 25%,rgba(239,166,63,.22),transparent 35%),linear-gradient(135deg,#242b36,#12161d);padding:18px;display:flex;align-items:end;color:var(--amber2);font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
+.cardbody{padding:22px}
+.meta{font-size:10px;color:var(--soft);margin-bottom:10px}
+.card h2{font-size:21px;line-height:1.25;margin:0 0 10px}
+.card p{font-size:12px;color:var(--muted);line-height:1.8}
+.read{font-size:10px;color:var(--amber2);font-weight:800;letter-spacing:1px;text-transform:uppercase}
+footer{margin-top:90px;padding:35px 0;background:#080a0f;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}
+.foot img{width:140px}
+.foot p,.footlinks{font-size:11px;color:var(--soft)}
+.footlinks{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.navlinks{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:end}.logo img{width:115px}.grid{grid-template-columns:1fr}.toolbar{flex-direction:column}.search{width:100%}.foot{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="../index.html"><img src="../assets/d-talks-logo.webp" alt="D-talks"></a>
+<nav class="navlinks">
+<a href="../index.html">Home</a>
+<a href="../about.html">About</a>
+<a href="../experience.html">Experience</a>
+<a href="../case-studies/index.html">Case Studies</a>
+<a href="../capabilities.html">Capabilities</a>
+<a href="../resources.html">Resources</a>
+<a class="active" href="index.html">Blog</a>
+<a class="nav-cta" href="../contact.html">Let's connect ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<div class="kicker">D-talks journal</div>
+<h1>Ideas that turn into<br><em>measurable growth.</em></h1>
+<p>Perspectives on growth marketing, digital strategy, SEO, analytics, performance and the systems behind sustainable business growth.</p>
+</div>
+</section>
+
+<section class="wrap">
+<div class="toolbar">
+<input id="search" class="search" placeholder="Search articles…">
+<div class="filters"><button class="filter active" data-cat="all">All topics</button><button class="filter" data-cat="Growth Marketing">Growth Marketing</button></div>
+</div>
+
+<div class="grid">
+
+    <article class="card"
+      data-title="how ai is changing digital marketing"
+      data-category="Growth Marketing">
+
+      <div class="cover" style="background-image:linear-gradient(0deg,rgba(11,13,18,.65),rgba(11,13,18,.05)),url('https://ik.imagekit.io/dt244148/d-talks-blogs/funny-pumpkin-head-earphones-with-microphone-sunglasses-call-center_131240-2302.avif');background-size:cover;background-position:center;">
+        Growth Marketing
+      </div>
+
+      <div class="cardbody">
+        <div class="meta"></div>
+
+        <h2>
+          <a href="my-first-test-blog/">How AI Is Changing Digital Marketing</a>
+        </h2>
+
+        <p>Testing the Notion to n8n publishing workflow.</p>
+
+        <a class="read" href="my-first-test-blog/">Read article ↗</a>
+      </div>
+    </article>
+  
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot">
+<div>
+<img src="../assets/d-talks-logo.webp" alt="D-talks">
+<p>Diwas Tripathi · Growth Marketing Leader</p>
+</div>
+<nav class="footlinks">
+<a href="../index.html">Home</a>
+<a href="../about.html">About</a>
+<a href="../resources.html">Resources</a>
+<a href="index.html">Blog</a>
+<a href="../contact.html">Contact</a>
+</nav>
+</div>
+</footer>
+
+<script>
+const s=document.querySelector('#search');
+const cards=[...document.querySelectorAll('.card')];
+const fs=[...document.querySelectorAll('.filter')];
+let cat='all';
+
+function apply(){
+  cards.forEach(c=>{
+    c.hidden=!(
+      c.dataset.title.includes(s.value.toLowerCase()) &&
+      (cat==='all'||cat===c.dataset.category)
+    );
+  });
+}
+
+s.addEventListener('input',apply);
+
+fs.forEach(f=>f.addEventListener('click',()=>{
+  fs.forEach(x=>x.classList.remove('active'));
+  f.classList.add('active');
+  cat=f.dataset.cat;
+  apply();
+}));
+</script>
+</body>
+</html>
