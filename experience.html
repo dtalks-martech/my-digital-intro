@@ -226,24 +226,8 @@ header .navlinks .nav-cta {
 </style>
 <link rel="icon" type="image/webp" href="assets/d-talks-logo.webp">
 </head>
-<body>
-  <header>
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="D-talks home">
-      <img src="assets/d-talks-logo.webp" alt="D-talks">
-    </a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a class="active" href="experience.html" aria-current="page">Experience</a>
-      <a href="case-studies/index.html">Case Studies</a>
-      <a href="capabilities.html">Capabilities</a>
-      <a href="resources.html">Resources</a>
-      <a href="blogs/index.html">Blog</a>
-      <a class="nav-cta" href="contact.html">Let's connect ↗</a>
-    </nav>
-  </div>
-</header>
+<body data-site-page="experience">
+  <div id="site-header" aria-label="Site header"></div>
 
   <main>
     <section class="hero">
@@ -389,17 +373,9 @@ header .navlinks .nav-cta {
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <div class="footer-row">
-        <a class="brand" href="index.html" aria-label="Diwas Tripathi home"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
-        <div class="footer-links">
-          <a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="case-studies/index.html">Case Studies</a><a href="resources.html">Resources</a><a href="blogs/index.html">Blog</a><a href="contact.html">Contact</a>
-        </div>
-      </div>
-      <div class="copyright">© <span id="year"></span> Diwas Tripathi. All rights reserved.</div>
-    </div>
-  </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <div id="site-footer" aria-label="Site footer"></div>
+  
+
+<script src="js/layout.js" defer></script>
 </body>
 </html>
