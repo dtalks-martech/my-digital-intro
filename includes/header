@@ -1,0 +1,20 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__brand" data-site-path="index.html" href="#" aria-label="D-talks, Diwas Tripathi home">
+      <img data-site-asset="assets/d-talks-logo.webp" src="" alt="D-talks">
+    </a>
+
+    <button class="site-header__toggle" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false">Menu ☰</button>
+
+    <nav class="site-header__links" id="site-navigation" aria-label="Main navigation">
+      <a data-site-path="index.html" data-page="home" href="#">Home</a>
+      <a data-site-path="about.html" data-page="about" href="#">About</a>
+      <a data-site-path="experience.html" data-page="experience" href="#">Experience</a>
+      <a data-site-path="case-studies/index.html" data-page="case-studies" href="#">Case Studies</a>
+      <a data-site-path="capabilities.html" data-page="capabilities" href="#">Capabilities</a>
+      <a data-site-path="resources.html" data-page="resources" href="#">Resources</a>
+      <a data-site-path="blogs/index.html" data-page="blog" href="#">Blog</a>
+      <a class="site-header__cta" data-site-path="contact.html" data-page="contact" href="#">Let's connect ↗</a>
+    </nav>
+  </div>
+</header>
