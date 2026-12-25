@@ -38,16 +38,8 @@ header .menu-btn{display:none!important;background:none!important;border:1px sol
 @media(max-width:900px){header .wrap.nav{width:min(1220px,calc(100% - 42px))!important}header .navlinks{gap:15px!important}header .logo img{width:142px!important}}
 @media(max-width:680px){header{height:68px!important}header .wrap.nav{width:calc(100% - 36px)!important}header .logo img{width:132px!important}header .menu-btn{display:block!important}header .navlinks{display:none!important;position:absolute!important;top:68px!important;left:0!important;right:0!important;background:#11151c!important;border-bottom:1px solid var(--line,#303744)!important;padding:20px!important;flex-direction:column!important;align-items:stretch!important;gap:12px!important}header .navlinks.open{display:flex!important}header .navlinks a{padding:7px 0!important}header .navlinks .nav-cta{text-align:center!important}}
 </style></head>
-<body>
-<header>
-<div class="wrap nav">
-<a aria-label="D-talks, Diwas Tripathi home" class="logo" href="../index.html"><img alt="D-talks: Conversations, Perspectives, Stories" src="../assets/d-talks-logo.webp"/></a>
-<button aria-label="Open navigation" class="menu-btn" id="menuBtn" aria-expanded="false">Menu ☰</button>
-<nav aria-label="Main navigation" class="navlinks" id="navlinks">
-<a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a aria-current="page" href="index.html">Case Studies</a><a href="../capabilities.html">Capabilities</a><a href="../resources.html">Resources</a><a href="../blogs/index.html">Blog</a><a class="nav-cta" href="../contact.html">Let's connect ↗</a>
-</nav>
-</div>
-</header>
+<body data-site-page="case-studies">
+<div id="site-header" aria-label="Site header"></div>
 <section class="hero"><div class="wrap"><div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="index.html">Case Studies</a><span>›</span>Seasia Infotech - Website Growth &amp; Lead Generation</div>
 <div class="hero-grid"><div><span class="tag">B2B · Website Growth · SEO · Lead Generation</span><h1>Seasia Infotech: <em>Website growth &amp; lead generation.</em></h1><p class="lede">A multi-year digital growth programme combining website strategy, SEO, content, technical improvements and lead-generation initiatives for an IT services business.</p></div>
 <div class="visual-panel"><div class="visual-content"><div class="visual-label">Website growth snapshot</div><div class="visual-title">Monthly website traffic</div><div class="bars" aria-label="Illustrative upward trend, not monthly data points"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="visual-foot"><span>13K monthly visits</span><span>43K monthly visits</span></div></div></div></div>
@@ -69,10 +61,9 @@ header .menu-btn{display:none!important;background:none!important;border:1px sol
 </aside></div>
 <div class="pager"><a class="back" href="index.html">← Back to Case Studies</a><a class="next" href="woosper-projects.html"><small>Next case study</small><strong>Woosper: Client Growth Projects →</strong></a></div>
 </main>
-<footer><div class="wrap"><div class="footrow"><a class="brand" href="../index.html"><img src="../assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a><div class="footlinks"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../experience.html">Experience</a><a href="index.html">Case Studies</a><a href="../resources.html">Resources</a><a href="../blogs/index.html">Blog</a><a href="../contact.html">Contact</a></div></div><div class="copy">© <span id="year"></span> Diwas Tripathi. All rights reserved.</div></div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
-<script>
-// Shared responsive navigation
-(()=>{const b=document.getElementById('menuBtn');const n=document.getElementById('navlinks');if(b&&n){b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');}));}})();
-</script>
+<div id="site-footer" aria-label="Site footer"></div>
+
+
+
+<script src="../js/layout.js" defer></script>
 </body></html>
