@@ -21,12 +21,6 @@ gtag('js', new Date());
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Inter,system-ui,sans-serif}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(var(--max),calc(100% - 72px));margin:auto}
-header{height:78px;position:sticky;top:0;background:rgba(11,13,18,.92);backdrop-filter:blur(16px);border-bottom:1px solid #303744;z-index:5}
-.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.logo img{width:158px;max-height:54px;object-fit:contain}
-.navlinks{display:flex;gap:25px;font-size:12px;color:#c2c8d1}
-.navlinks a:hover,.active{color:var(--amber2)}
-.nav-cta{padding:9px 14px;border:1px solid var(--amber);border-radius:4px;color:var(--amber2)}
 .hero{padding:82px 0 48px;background:radial-gradient(circle at 88% 5%,rgba(239,166,63,.12),transparent 30%)}
 .kicker{color:var(--amber);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
 .hero h1{font-size:clamp(44px,6vw,72px);line-height:1.04;letter-spacing:-3px;margin:17px 0}
@@ -46,13 +40,8 @@ header{height:78px;position:sticky;top:0;background:rgba(11,13,18,.92);backdrop-
 .card h2{font-size:21px;line-height:1.25;margin:0 0 10px}
 .card p{font-size:12px;color:var(--muted);line-height:1.8}
 .read{font-size:10px;color:var(--amber2);font-weight:800;letter-spacing:1px;text-transform:uppercase}
-footer{margin-top:90px;padding:35px 0;background:#080a0f;border-top:1px solid var(--line)}
-.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}
-.foot img{width:140px}
-.foot p,.footlinks{font-size:11px;color:var(--soft)}
-.footlinks{display:flex;gap:18px;flex-wrap:wrap}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:650px){.wrap{width:calc(100% - 36px)}.navlinks{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:end}.logo img{width:115px}.grid{grid-template-columns:1fr}.toolbar{flex-direction:column}.search{width:100%}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.grid{grid-template-columns:1fr}.toolbar{flex-direction:column}.search{width:100%}}
 </style>
 </head>
 
@@ -70,8 +59,8 @@ footer{margin-top:90px;padding:35px 0;background:#080a0f;border-top:1px solid va
 
 <section class="wrap">
 <div class="toolbar">
-<input id="search" class="search" placeholder="Search articles…">
-<div class="filters"><button class="filter active" data-cat="all">All topics</button><button class="filter" data-cat="Growth Marketing">Growth Marketing</button></div>
+<input id="search" class="search" type="search" placeholder="Search articles…" aria-label="Search articles">
+<div class="filters"><button class="filter active" data-cat="all" type="button">All topics</button><button class="filter" data-cat="Growth Marketing" type="button">Growth Marketing</button></div>
 </div>
 
 <div class="grid">
@@ -104,27 +93,28 @@ footer{margin-top:90px;padding:35px 0;background:#080a0f;border-top:1px solid va
 <div id="site-footer" aria-label="Site footer"></div>
 
 <script>
-const s=document.querySelector('#search');
-const cards=[...document.querySelectorAll('.card')];
-const fs=[...document.querySelectorAll('.filter')];
-let cat='all';
+const s = document.querySelector('#search');
+const cards = [...document.querySelectorAll('.card')];
+const fs = [...document.querySelectorAll('.filter')];
+let cat = 'all';
 
-function apply(){
-  cards.forEach(c=>{
-    c.hidden=!(
-      c.dataset.title.includes(s.value.toLowerCase()) &&
-      (cat==='all'||cat===c.dataset.category)
+function applyFilters() {
+  const searchTerm = s.value.toLowerCase().trim();
+  cards.forEach(card => {
+    card.hidden = !(
+      card.dataset.title.includes(searchTerm) &&
+      (cat === 'all' || cat === card.dataset.category)
     );
   });
 }
 
-s.addEventListener('input',apply);
+s.addEventListener('input', applyFilters);
 
-fs.forEach(f=>f.addEventListener('click',()=>{
-  fs.forEach(x=>x.classList.remove('active'));
-  f.classList.add('active');
-  cat=f.dataset.cat;
-  apply();
+fs.forEach(filter => filter.addEventListener('click', () => {
+  fs.forEach(button => button.classList.remove('active'));
+  filter.classList.add('active');
+  cat = filter.dataset.cat;
+  applyFilters();
 }));
 </script>
 
