@@ -108,6 +108,153 @@
     document.body.appendChild(button);
   }
 
+
+
+  function safeHttpUrl(value) {
+    if (!value) return '';
+    try {
+      const parsed = new URL(value, siteRoot);
+      return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function createLatestBlogCard(sourceCard, listingUrl) {
+    const titleLink = sourceCard.querySelector('h2 a');
+    if (!titleLink) return null;
+
+    const rawHref = titleLink.getAttribute('href') || '';
+    let articleUrl;
+    try {
+      articleUrl = new URL(rawHref, listingUrl);
+    } catch (_) {
+      return null;
+    }
+    if (articleUrl.origin !== listingUrl.origin) return null;
+
+    const title = (titleLink.textContent || '').trim();
+    if (!title) return null;
+
+    const sourceCover = sourceCard.querySelector('.cover');
+    const category = (sourceCover?.textContent || 'Growth Marketing').trim();
+    const date = (sourceCard.querySelector('.meta')?.textContent || '').trim();
+    const excerpt = (sourceCard.querySelector('.cardbody p, p')?.textContent || '').trim();
+
+    const card = document.createElement('article');
+    card.className = 'latest-blog-card';
+
+    const imageLink = document.createElement('a');
+    imageLink.className = 'latest-blog-card__image-link';
+    imageLink.href = articleUrl.href;
+    imageLink.setAttribute('aria-label', `Read ${title}`);
+
+    const cover = document.createElement('div');
+    cover.className = 'latest-blog-card__cover';
+    cover.setAttribute('aria-hidden', 'true');
+
+    // Reuse the listing card's cover image when it is a valid HTTP(S) URL.
+    const styleText = sourceCover?.getAttribute('style') || '';
+    const imageMatch = styleText.match(/url\((?:['"])?(https?:\/\/.*?)(?:['"])?\)/i);
+    const imageUrl = imageMatch ? safeHttpUrl(imageMatch[1]) : '';
+    if (imageUrl) {
+      cover.style.backgroundImage = `linear-gradient(0deg, rgba(11,13,18,.68), rgba(11,13,18,.06)), url("${imageUrl.replace(/["\\]/g, '\\$&')}")`;
+      cover.classList.add('has-image');
+    }
+    imageLink.appendChild(cover);
+
+    const body = document.createElement('div');
+    body.className = 'latest-blog-card__body';
+
+    const meta = document.createElement('div');
+    meta.className = 'latest-blog-card__meta';
+    const categoryLabel = document.createElement('span');
+    categoryLabel.className = 'latest-blog-card__category';
+    categoryLabel.textContent = category;
+    meta.appendChild(categoryLabel);
+    if (date) {
+      const dateLabel = document.createElement('time');
+      dateLabel.textContent = date;
+      meta.appendChild(dateLabel);
+    }
+
+    const heading = document.createElement('h3');
+    const headingLink = document.createElement('a');
+    headingLink.href = articleUrl.href;
+    headingLink.textContent = title;
+    heading.appendChild(headingLink);
+
+    const summary = document.createElement('p');
+    summary.textContent = excerpt;
+
+    const readLink = document.createElement('a');
+    readLink.className = 'latest-blog-card__read';
+    readLink.href = articleUrl.href;
+    readLink.textContent = 'Read article ↗';
+
+    body.append(meta, heading);
+    if (excerpt) body.appendChild(summary);
+    body.appendChild(readLink);
+    card.append(imageLink, body);
+    return card;
+  }
+
+  async function mountLatestBlogs() {
+    const mounts = document.querySelectorAll('[data-latest-blogs]');
+    if (!mounts.length) return;
+
+    const listingUrl = new URL('blogs/index.html', siteRoot);
+    const response = await fetch(listingUrl.href, { cache: 'no-store' });
+    if (!response.ok) {
+      throw new Error(`Unable to load latest blog posts (${response.status})`);
+    }
+
+    const listingHtml = await response.text();
+    const listingDocument = new DOMParser().parseFromString(listingHtml, 'text/html');
+    const sourceCards = [...listingDocument.querySelectorAll('.grid .card, .card')];
+    const latestCards = sourceCards
+      .map(card => createLatestBlogCard(card, listingUrl))
+      .filter(Boolean)
+      .slice(0, 3);
+
+    mounts.forEach(mount => {
+      mount.replaceChildren();
+      if (!latestCards.length) {
+        mount.hidden = true;
+        return;
+      }
+
+      mount.hidden = false;
+      const section = document.createElement('section');
+      section.className = 'latest-blogs-section';
+      section.setAttribute('aria-labelledby', 'latest-blogs-title');
+
+      const headingRow = document.createElement('div');
+      headingRow.className = 'latest-blogs-section__heading';
+
+      const headingGroup = document.createElement('div');
+      const eyebrow = document.createElement('p');
+      eyebrow.className = 'latest-blogs-section__eyebrow';
+      eyebrow.textContent = 'D-talks journal';
+      const heading = document.createElement('h2');
+      heading.id = 'latest-blogs-title';
+      heading.textContent = 'Latest from the blog';
+      headingGroup.append(eyebrow, heading);
+
+      const allLink = document.createElement('a');
+      allLink.className = 'latest-blogs-section__all';
+      allLink.href = listingUrl.href;
+      allLink.textContent = 'View all articles ↗';
+      headingRow.append(headingGroup, allLink);
+
+      const grid = document.createElement('div');
+      grid.className = 'latest-blogs-section__grid';
+      latestCards.forEach(card => grid.appendChild(card.cloneNode(true)));
+      section.append(headingRow, grid);
+      mount.appendChild(section);
+    });
+  }
+
   async function mountComponent(mountId, componentPath, componentName) {
     const mountPoint = document.getElementById(mountId);
     if (!mountPoint) return;
@@ -129,6 +276,9 @@
   loadStylesheet();
   configureContactLinks();
   mountWhatsAppButton();
+  mountLatestBlogs().catch((error) => {
+    console.error('D-talks latest blogs:', error);
+  });
 
   Promise.all([
     mountComponent('site-header', 'includes/header.html', 'header'),
