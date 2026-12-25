@@ -2,6 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M3TDN42T"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="About Diwas Tripathi, growth marketing leader and hands-on strategist.">
   <title>About | Diwas Tripathi</title>
@@ -19,12 +27,14 @@
     body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
-    header{height:82px;border-bottom:1px solid rgba(255,255,255,.09);display:flex;align-items:center;position:sticky;top:0;background:rgba(13,16,22,.92);backdrop-filter:blur(14px);z-index:10}
-    .nav{display:flex;align-items:center;justify-content:space-between}
-    .logo{font:800 27px Manrope,sans-serif;letter-spacing:-2px}.logo span{color:var(--gold)}
-    nav{display:flex;gap:30px;align-items:center;font-size:13px;color:#c5cbd4}
-    nav a:hover,.footer-links a:hover{color:var(--gold)}
-    .nav-cta{padding:11px 17px;border:1px solid var(--gold);border-radius:5px;color:var(--gold2)}
+    .site-header{display:block;height:78px;position:sticky;top:0;padding:0;background:rgba(11,13,18,.92);backdrop-filter:blur(16px);border-bottom:1px solid #303744;z-index:10}
+    .site-header-wrap{width:min(1220px,calc(100% - 72px));height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between}
+    .site-logo{display:block;flex:0 0 auto}
+    .site-logo img{display:block;width:158px;max-height:54px;object-fit:contain}
+    .site-navlinks{display:flex;align-items:center;gap:25px;font:12px/1.7 Inter,system-ui,sans-serif;color:#c2c8d1}
+    .site-navlinks a:hover,.site-navlinks a.active{color:#ffd18a}
+    .site-navlinks .nav-cta{padding:9px 14px;border:1px solid #efa63f;border-radius:4px;color:#ffd18a}
+    .footer-links a:hover{color:var(--gold)}
     .eyebrow{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
     h1,h2,h3,p{margin-top:0}
     h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.045em;line-height:1.08}
@@ -90,19 +100,27 @@
     @media(max-width:560px){
       header{height:auto;padding:17px 0}.nav{align-items:flex-start}.nav nav{justify-content:flex-end;flex-wrap:wrap;max-width:75%;font-size:11px;gap:10px 15px}.nav-cta{padding:7px 10px}.hero{padding:62px 0}.hero-grid{gap:35px}.stats,.story-grid,.principles,.beyond{grid-template-columns:1fr}.stat{min-height:unset}.journey-row{grid-template-columns:1fr;gap:8px;padding:20px}.contact-band,.footer-row{align-items:flex-start;flex-direction:column}.contact-band{padding:28px}.footer-links{gap:13px}
     }
+
+    @media(max-width:650px){
+      .site-header-wrap{width:calc(100% - 36px)}
+      .site-navlinks{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}
+      .site-logo img{width:115px}
+    }
   </style>
 <link rel="icon" type="image/webp" href="assets/d-talks-logo.webp">
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="index.html" aria-label="D-talks home"><img src="assets/d-talks-logo.webp" alt="D-talks" style="display:block;width:148px;height:auto;max-height:48px;object-fit:contain"></a>
-    <nav aria-label="Main navigation">
+<header class="site-header">
+  <div class="site-header-wrap">
+    <a class="site-logo" href="index.html" aria-label="D-talks home"><img src="assets/d-talks-logo.webp" alt="D-talks"></a>
+    <nav class="site-navlinks" aria-label="Main navigation">
       <a href="index.html">Home</a>
+      <a class="active" href="about.html" aria-current="page">About</a>
       <a href="experience.html">Experience</a>
       <a href="case-studies/index.html">Case Studies</a>
       <a href="capabilities.html">Capabilities</a>
       <a href="resources.html">Resources</a>
+      <a href="blogs/index.html">Blog</a>
       <a class="nav-cta" href="contact.html">Let's connect ↗</a>
     </nav>
   </div>
