@@ -50,43 +50,6 @@ gtag('js', new Date());
       margin: auto;
     }
 
-    header {
-      height: 78px;
-      background: rgba(11,13,18,.94);
-      border-bottom: 1px solid rgba(255,255,255,.09);
-    }
-
-    .nav {
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .logo img {
-      width: 158px;
-      max-height: 54px;
-      object-fit: contain;
-    }
-
-    .navlinks {
-      display: flex;
-      gap: 29px;
-      align-items: center;
-      font-size: 12px;
-      color: #c2c8d1;
-    }
-
-    .navlinks a:hover,
-    .back-link:hover { color: var(--amber2); }
-
-    .nav-cta {
-      padding: 10px 15px;
-      border: 1px solid var(--amber);
-      border-radius: 4px;
-      color: var(--amber2);
-    }
-
     .article-hero {
       padding: 100px 0 65px;
       border-bottom: 1px solid var(--line);
@@ -269,46 +232,6 @@ gtag('js', new Date());
       font-size: 12px;
     }
 
-    footer {
-      background: #080a0f;
-      border-top: 1px solid var(--line);
-      padding: 38px 0 25px;
-    }
-
-    .footer-top,
-    .footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      gap: 25px;
-      flex-wrap: wrap;
-    }
-
-    .footer-brand p,
-    .footer-bottom {
-      color: var(--soft);
-      font-size: 11px;
-    }
-
-    .footer-brand img {
-      width: 145px;
-      max-height: 50px;
-      object-fit: contain;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    .footer-bottom {
-      border-top: 1px solid #252b35;
-      margin-top: 25px;
-      padding-top: 17px;
-    }
-
     @media(max-width: 850px) {
       .article-layout {
         grid-template-columns: 1fr;
@@ -323,9 +246,6 @@ gtag('js', new Date());
 
     @media(max-width: 680px) {
       .wrap { width: calc(100% - 36px); }
-      header { height: auto; padding: 16px 0; }
-      .nav { align-items: flex-start; gap: 15px; flex-direction: column; }
-      .navlinks { gap: 15px; flex-wrap: wrap; }
       .article-hero { padding: 65px 0 45px; }
       h1 { letter-spacing: -1.8px; }
       .article-layout { padding: 50px 0 70px; }
@@ -551,6 +471,6 @@ gtag('js', new Date());
 
   <div id="site-footer" aria-label="Site footer"></div>
 
-<script src="../../js/layout.js" defer></script>
+  <script src="../../js/layout.js" defer></script>
 </body>
 </html>
