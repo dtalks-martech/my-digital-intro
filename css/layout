@@ -1,0 +1,126 @@
+/* Shared D-talks header. Keep this file as the single styling source for the site navigation. */
+#site-header { position: sticky; top: 0; z-index: 50; min-height: 78px; }
+
+.site-header {
+  display: block;
+  height: 78px;
+  position: relative;
+  top: auto;
+  padding: 0;
+  background: rgba(11, 13, 18, .88);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, .09);
+  z-index: 50;
+}
+
+.site-header__inner {
+  width: min(1220px, calc(100% - 64px));
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.site-header__brand {
+  display: flex;
+  align-items: center;
+  line-height: 0;
+  flex: 0 0 auto;
+}
+
+.site-header__brand img {
+  display: block;
+  width: 158px;
+  height: auto;
+  max-height: 54px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.site-header__links {
+  display: flex;
+  position: static;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 29px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  font-size: 12px;
+  color: #c2c8d1;
+  max-width: none;
+}
+
+.site-header__links a {
+  padding: 0;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+
+.site-header__links a:hover,
+.site-header__links a.active,
+.site-header__links a[aria-current="page"] {
+  color: #ffd18a;
+}
+
+.site-header__links .site-header__cta {
+  padding: 10px 15px;
+  border: 1px solid #efa63f;
+  border-radius: 4px;
+  color: #ffd18a;
+}
+
+.site-header__toggle {
+  display: none;
+  background: none;
+  border: 1px solid #303744;
+  color: #fff;
+  padding: 8px 11px;
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .site-header__inner { width: min(1220px, calc(100% - 42px)); }
+  .site-header__links { gap: 15px; }
+  .site-header__brand img { width: 142px; }
+}
+
+@media (max-width: 680px) {
+  #site-header { min-height: 68px; }
+  .site-header { height: 68px; }
+  .site-header__inner { width: calc(100% - 36px); }
+  .site-header__brand img { width: 132px; }
+  .site-header__toggle { display: block; }
+  .site-header__links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #11151c;
+    border-bottom: 1px solid #303744;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .site-header__links.is-open { display: flex; }
+  .site-header__links a { padding: 7px 0; }
+  .site-header__links .site-header__cta { text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header__links a { transition: none; }
+}
