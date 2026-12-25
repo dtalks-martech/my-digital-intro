@@ -1,5 +1,6 @@
 /* Shared D-talks header. Keep this file as the single styling source for the site navigation. */
 #site-header { position: sticky; top: 0; z-index: 50; min-height: 78px; }
+#site-header .site-header { height: 78px !important; }
 
 .site-header {
   display: block;
@@ -98,7 +99,7 @@
 
 @media (max-width: 680px) {
   #site-header { min-height: 68px; }
-  .site-header { height: 68px; }
+  #site-header .site-header { height: 68px !important; }
   .site-header__inner { width: calc(100% - 36px); }
   .site-header__brand img { width: 132px; }
   .site-header__toggle { display: block; }
