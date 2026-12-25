@@ -65,22 +65,28 @@
     });
   }
 
-  async function mountHeader() {
-    const mountPoint = document.getElementById('site-header');
+  async function mountComponent(mountId, componentPath, componentName) {
+    const mountPoint = document.getElementById(mountId);
     if (!mountPoint) return;
 
     loadStylesheet();
-    const response = await fetch(new URL('includes/header.html', siteRoot));
+    const response = await fetch(new URL(componentPath, siteRoot));
     if (!response.ok) {
-      throw new Error(`Unable to load shared header (${response.status})`);
+      throw new Error(`Unable to load shared ${componentName} (${response.status})`);
     }
 
     mountPoint.innerHTML = await response.text();
     setRootRelativePaths(mountPoint);
-    initialiseNavigation(mountPoint);
+
+    if (componentName === 'header') {
+      initialiseNavigation(mountPoint);
+    }
   }
 
-  mountHeader().catch((error) => {
-    console.error('D-talks shared header:', error);
+  Promise.all([
+    mountComponent('site-header', 'includes/header.html', 'header'),
+    mountComponent('site-footer', 'includes/footer.html', 'footer')
+  ]).catch((error) => {
+    console.error('D-talks shared layout:', error);
   });
 })();
